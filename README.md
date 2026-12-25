@@ -126,3 +126,10 @@ A company tied to the wrong lab, or a theme that misses something, is worth an i
 Labweave. *Company research exposure: what the scientists of listed companies publish* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25618438](https://doi.org/10.5281/zenodo.25618438)
 
 The sample and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Labweave](https://labweave.co) is not connected to the companies, the funds or MSCI. Nothing here is investment advice.
+
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)

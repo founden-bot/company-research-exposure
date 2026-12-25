@@ -95,9 +95,19 @@ These are middle values. Against their sector, the two groups are 2.8 points of 
 - A paper with authors from two companies counts for both.
 - Some groups share their name with a parent or sister that isn't listed, as many Chinese and Korean groups do. Where the address doesn't say which one it was, the paper is left out or counts for the listed company that carries the name.
 
+## Free AI assistant connector (MCP)
+
+Query the yearly figures for 1,364 listed companies (and US federal lab instrument spending by listed maker) directly from Claude, ChatGPT, or Cursor with no account:
+
+- **Endpoint (streamable HTTP):** `https://labweave.co/api/mcp/companies`
+- **Official MCP Registry:** `co.labweave/stocks-company-research`
+- **Setup guide and sample questions:** [labweave.co/companies/assistant](https://labweave.co/companies/assistant)
+
+The connector returns yearly totals only. The quarterly series, all 3,550 companies, individual papers, and share identifiers stay in the licensed file.
+
 ## The whole file
 
-All 3,550 companies by quarter and theme, every paper with its company, the 6,655 research units and who owns them, and the takeovers with dates and sources. It costs $24,000 a year, with new files every month, and starts with a free trial of 30 days. Write to [hello@labweave.co](mailto:hello@labweave.co).
+All 3,550 companies by quarter and theme, every paper with its company, the 6,655 research units and who owns them, and the takeovers with dates and sources. It costs $24,000 a year, with new files every month, and starts with a free trial of 30 days at [labweave.co/companies](https://labweave.co/companies#whole-file) or by writing to [hello@labweave.co](mailto:hello@labweave.co). Answers to the FISD Data Provider Due Diligence Questionnaire (sources, licences, robots.txt, personal data, inside information, and AI checks) are at [labweave.co/due-diligence](https://labweave.co/due-diligence).
 
 It covers 80% of the weight of the fund that tracks MSCI's all-country index of large, mid and small companies (SPGM, holdings of 23 December 2026), counting companies with at least one paper since 2023, and 72% with at least 20.
 

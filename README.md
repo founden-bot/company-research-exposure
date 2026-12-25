@@ -2,41 +2,42 @@
 
 A company can call itself an AI, battery or cancer company in its annual report. This dataset looks at what its own scientists publish instead. It ties research papers to the listed company their authors work for, and counts them by theme.
 
-**The whole file:** 3,565 listed companies, 3.0 million papers, 20 themes, by quarter, up to 2026-12-25. **Here, free:** the 300 listed companies that published most since 2024, by theme and year since 2010.
+**The whole file:** 3,550 listed companies, 3.0 million papers, 20 themes, by quarter, up to 2026-12-25. **Here, free:** the 300 listed companies that published most since 2024, by theme and year since 2010.
 
 | File | What it holds |
 |---|---|
-| [`data/companies.csv`](data/companies.csv) | One row per company: country of its head office, exchange (MIC), ticker, ISIN, LEI and CIK where known, number of research units, papers per period |
+| [`data/companies.csv`](data/companies.csv) | One row per company: country of its head office, exchange (MIC), ticker, FIGI, ISIN, LEI and CIK where known, number of research units, papers per period |
 | [`data/exposure.csv`](data/exposure.csv) | One row per company and theme: papers 2021 to 2023 and since 2024, their share of the company's papers, and the company's share of all company papers in the theme |
 | [`data/yearly.csv`](data/yearly.csv) | One row per company, theme and year since 2010: number of papers. Theme `all` counts every paper once |
 | [`data/themes.csv`](data/themes.csv) | Which research topics make up each theme |
+| [`data/columns.csv`](data/columns.csv) | What every column means |
 
 ## Who publishes most, by theme
 
-Papers of all 3,565 companies, since 2024 against 2021 to 2023.
+Papers of all 3,550 companies, since 2024 against 2021 to 2023.
 
 | Theme | Papers since 2024 | Before | Companies | Most papers since 2024 |
 |---|---|---|---|---|
-| Ageing and brain disease | 3,462 | 3,427 | 366 | Roche (346), Eli Lilly and Company (286), Eisai (281) |
-| Artificial intelligence | 53,174 | 42,213 | 1,208 | Microsoft (4,107), Alibaba Group (3,679), Tencent (3,500) |
-| Batteries and energy storage | 3,829 | 2,712 | 417 | Contemporary Amperex Technology Co. Limited (259), Sinopec (190), General Motors (147) |
-| Cancer | 17,851 | 18,224 | 715 | AstraZeneca (1,343), Roche (1,255), Merck & Co. (1,166) |
-| Clean energy | 8,453 | 5,967 | 742 | Sinopec (832), Power Construction Corporation of China (607), Saudi Aramco (367) |
-| Cybersecurity | 7,295 | 5,677 | 590 | Alphabet Inc. (412), IBM (404), Microsoft (344) |
-| Food and farming | 3,658 | 3,667 | 597 | Corteva (230), Luzhou Laojiao (176), BASF (167) |
-| Genomics and gene therapy | 5,663 | 5,267 | 470 | Roche (482), AstraZeneca (308), Illumina (178) |
-| Infection and vaccines | 8,740 | 10,727 | 604 | Pfizer (1,062), GSK (832), Merck & Co. (717) |
-| Medical devices and imaging | 5,545 | 5,398 | 500 | Siemens Healthineers (1,042), United Imaging Healthcare (515), Koninklijke Philips NV (440) |
-| Obesity, diabetes and metabolism | 3,098 | 2,807 | 269 | Novo Nordisk (585), Eli Lilly and Company (506), AstraZeneca (264) |
+| Ageing and brain disease | 3,461 | 3,425 | 366 | Roche (346), Eli Lilly and Company (286), Eisai (281) |
+| Artificial intelligence | 53,166 | 42,207 | 1,211 | Microsoft (4,107), Alibaba Group (3,679), Tencent (3,500) |
+| Batteries and energy storage | 3,828 | 2,713 | 419 | Contemporary Amperex Technology Co. Limited (259), Sinopec (190), General Motors (147) |
+| Cancer | 17,841 | 18,220 | 714 | AstraZeneca (1,343), Roche (1,255), Merck & Co. (1,166) |
+| Clean energy | 8,450 | 5,966 | 743 | Sinopec (832), Power Construction Corporation of China (607), Saudi Aramco (367) |
+| Cybersecurity | 7,295 | 5,677 | 591 | Alphabet Inc. (412), IBM (404), Microsoft (344) |
+| Food and farming | 3,657 | 3,667 | 598 | Corteva (230), Luzhou Laojiao (176), BASF (167) |
+| Genomics and gene therapy | 5,661 | 5,266 | 470 | Roche (482), AstraZeneca (308), Illumina (178) |
+| Infection and vaccines | 8,739 | 10,725 | 604 | Pfizer (1,062), GSK (832), Merck & Co. (717) |
+| Medical devices and imaging | 5,530 | 5,397 | 500 | Siemens Healthineers (1,044), United Imaging Healthcare (515), Koninklijke Philips NV (440) |
+| Obesity, diabetes and metabolism | 3,094 | 2,805 | 269 | Novo Nordisk (585), Eli Lilly and Company (506), AstraZeneca (264) |
 | Electric and self-driving vehicles | 3,627 | 3,320 | 401 | Toyota (164), Geely Automobile (115), BYD (112) |
 | Nuclear energy | 850 | 630 | 142 | Korea Electric Power Corporation (164), ČEZ Group (143), Mitsubishi Heavy Industries (42) |
-| Oil and gas | 12,551 | 12,416 | 207 | PetroChina (4,466), Sinopec (3,129), Saudi Aramco (1,122) |
-| Quantum technology | 3,967 | 2,374 | 280 | IBM (643), Alphabet Inc. (256), NTT, Inc. (241) |
-| Robotics and automation | 3,472 | 2,628 | 453 | Nvidia (171), Microsoft (147), Toyota (143) |
-| Semiconductors | 11,071 | 9,945 | 522 | Samsung Electronics (1,340), STMicroelectronics (633), Intel (597) |
-| Space | 1,543 | 978 | 221 | Airbus (109), China Telecom (94), Thales Group (84) |
-| Water, waste and recycling | 2,834 | 2,437 | 496 | Sinopec (379), Power Construction Corporation of China (169), PetroChina (125) |
-| 5G, 6G and wireless | 10,222 | 9,855 | 518 | China Mobile (1,014), NTT, Inc. (680), China Telecom (640) |
+| Oil and gas | 12,551 | 12,416 | 206 | PetroChina (4,466), Sinopec (3,129), Saudi Aramco (1,122) |
+| Quantum technology | 3,966 | 2,373 | 281 | IBM (643), Alphabet Inc. (256), NTT, Inc. (241) |
+| Robotics and automation | 3,471 | 2,628 | 453 | Nvidia (171), Microsoft (147), Toyota (143) |
+| Semiconductors | 11,071 | 9,945 | 525 | Samsung Electronics (1,339), STMicroelectronics (633), Intel (597) |
+| Space | 1,543 | 978 | 222 | Airbus (109), China Telecom (94), Thales Group (84) |
+| Water, waste and recycling | 2,832 | 2,437 | 494 | Sinopec (379), Power Construction Corporation of China (169), PetroChina (125) |
+| 5G, 6G and wireless | 10,222 | 9,855 | 519 | China Mobile (1,014), NTT, Inc. (680), China Telecom (640) |
 
 ## Where China's listed companies gained most
 
@@ -77,17 +78,18 @@ These are middle values. Against their sector, the two groups are 2.8 points of 
 
 - The papers come from [OpenAlex](https://openalex.org), an open index of research: its bulk file of October 2026, and its API for everything since July. Retracted papers are left out.
 - An author's address on a paper names the lab or company unit they work for. 6,655 such units were tied to a listed company: through Wikidata, by exact name on the exchanges' own lists, and by reading. AI models read every unit tied to another name, and a second time all 2,909 units with many papers. More than 460 ties were corrected.
-- 70 units carry a name that several companies share, such as Siemens and Siemens Healthineers. Their papers were divided one by one, by the address the authors wrote.
+- 73 units carry a name that several companies share, such as Siemens and Siemens Healthineers. Their papers were divided one by one, by the address the authors wrote.
 - **Checked:** for every unit we read up to four papers and the address their authors wrote, 24,812 papers in all. 97.7% of the addresses name the company or its unit. Weighted by papers, about 1.4% turned out not to be the company's. Units that failed were then removed.
 - A company's history includes the companies it later bought. The whole file lists 299 takeovers and name changes, 272 with the month, so papers can be counted from the day they joined.
 - Themes are lists of OpenAlex topics chosen by hand, then checked on 25 December 2026: AI models read recent titles of every topic with at least 0.6% of its theme's papers. 24 topics were taken out because their papers are about something else today (`Reinforcement Learning in Robotics`, for one, is now mostly about training language models), and 15 were added.
 - A topic can belong to two themes, so themes do not add up to a total.
 - A company's country is that of its head office, mostly by Wikidata.
+- ISINs and LEIs were matched with [ESMA's register](https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_firds_files) of shares traded in the EU, FIGIs come from [OpenFIGI](https://www.openfigi.com). US and Canadian ISINs are left out, because they contain CUSIP numbers, which need a licence: use the FIGI, the ticker or the CIK there.
 - Tickers were compared with the lists of the US, Tokyo, Hong Kong, Taiwan, Swiss and Australian exchanges on 24 and 25 December 2026. Elsewhere `listed_now` says "not checked".
 
 ## What it can't tell you
 
-- Many companies publish little or nothing. 1,393 of the 3,565 have 20 or more papers since 2024. Banks, shops and property companies mostly have none.
+- Many companies publish little or nothing. 1,393 of the 3,550 have 20 or more papers since 2024. Banks, shops and property companies mostly have none.
 - About one paper in eight carries only a year. It counts in that year, and in no quarter.
 - The index was rebuilt in October 2025, so nobody can reconstruct which day an older paper first showed up in it. New papers are on record a median of one day after they appear.
 - A paper with authors from two companies counts for both.
@@ -95,7 +97,7 @@ These are middle values. Against their sector, the two groups are 2.8 points of 
 
 ## The whole file
 
-All 3,565 companies by quarter and theme, every paper with its company, the 6,655 research units and who owns them, and the takeovers with dates and sources. It costs $24,000 a year, with new files every month, and starts with a free trial of 30 days. Write to [hello@labweave.co](mailto:hello@labweave.co).
+All 3,550 companies by quarter and theme, every paper with its company, the 6,655 research units and who owns them, and the takeovers with dates and sources. It costs $24,000 a year, with new files every month, and starts with a free trial of 30 days. Write to [hello@labweave.co](mailto:hello@labweave.co).
 
 It covers 80% of the weight of the fund that tracks MSCI's all-country index of large, mid and small companies (SPGM, holdings of 23 December 2026), counting companies with at least one paper since 2023, and 72% with at least 20.
 

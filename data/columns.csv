@@ -1,0 +1,35 @@
+file,column,meaning
+companies.csv,company_id,"Our own short name of the company, the same in every file"
+companies.csv,company,Name of the company
+companies.csv,country,"Country of its head office (ISO 3166, two letters)"
+companies.csv,exchange_mic,Exchange of its main listing (ISO 10383 MIC)
+companies.csv,ticker,Ticker on that exchange
+companies.csv,listed_now,"yes, no, or not checked: whether the exchange's own list names it (US, Tokyo, Hong Kong, Taiwan, Swiss and Australian exchanges)"
+companies.csv,isin,"ISIN of the share on that exchange. Empty for US and Canadian numbers, which need a CUSIP licence"
+companies.csv,figi,"Composite FIGI of the share, Bloomberg's open identifier"
+companies.csv,figi_share_class,"FIGI of the share class, the same on every exchange"
+companies.csv,lei,Legal entity identifier of the issuer
+companies.csv,cik,Number of the company at the SEC
+companies.csv,wikidata,Its item at Wikidata
+companies.csv,research_units,Number of labs and company units tied to it
+companies.csv,first_year,Year of its first paper on record
+companies.csv,papers_all_years,"Papers with at least one author at the company. A paper of two companies counts for both, in all years"
+companies.csv,papers_2021_2023,"The same, published from 2021 to 2023"
+companies.csv,papers_since_2024,"The same, published since 1 January 2024"
+exposure.csv,company_id,"Our own short name of the company, the same in every file"
+exposure.csv,company,Name of the company
+exposure.csv,ticker,Ticker on that exchange
+exposure.csv,theme,"Short name of the theme (themes.csv). In quarterly.csv and yearly.csv, all means every paper, whatever its theme"
+exposure.csv,papers_since_2024,"The same, published since 1 January 2024"
+exposure.csv,share_of_papers_since_2024,"Part of all the company's papers since 2024 that is on the theme, from 0 to 1"
+exposure.csv,papers_2021_2023,"The same, published from 2021 to 2023"
+exposure.csv,share_of_papers_2021_2023,The same for 2021 to 2023
+exposure.csv,share_of_all_company_papers_in_theme_since_2024,"The company's part of all papers by listed companies on the theme since 2024, from 0 to 1"
+yearly.csv,company_id,"Our own short name of the company, the same in every file"
+yearly.csv,year,Year of publication
+yearly.csv,theme,"Short name of the theme (themes.csv). In quarterly.csv and yearly.csv, all means every paper, whatever its theme"
+yearly.csv,papers,Papers with at least one author at the company. A paper of two companies counts for both
+themes.csv,theme,"Short name of the theme (themes.csv). In quarterly.csv and yearly.csv, all means every paper, whatever its theme"
+themes.csv,theme_name,Name of the theme
+themes.csv,topic_openalex_id,Number of the research topic at OpenAlex
+themes.csv,topic,Name of the topic

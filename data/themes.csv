@@ -1,0 +1,682 @@
+theme,theme_name,topic_openalex_id,topic
+ageing,Ageing and brain disease,T10009,Dementia and Cognitive Impairment Research
+ageing,Ageing and brain disease,T10071,Bone health and osteoporosis research
+ageing,Ageing and brain disease,T10085,Parkinson's Disease Mechanisms and Treatments
+ageing,Ageing and brain disease,T10086,Alzheimer's disease research and treatments
+ageing,Ageing and brain disease,T10105,Osteoarthritis Treatment and Mechanisms
+ageing,Ageing and brain disease,T10114,"Balance, Gait, and Falls Prevention"
+ageing,Ageing and brain disease,T10312,"Health, Nursing, Elderly Care"
+ageing,Ageing and brain disease,T11011,Frailty in Older Adults
+ageing,Ageing and brain disease,T11266,Neuroinflammation and Neurodegeneration Mechanisms
+ageing,Ageing and brain disease,T11376,Geriatric Care and Nursing Homes
+ageing,Ageing and brain disease,T12023,Cholinesterase and Neurodegenerative Diseases
+ageing,Ageing and brain disease,T13695,"Aging, Elder Care, and Social Issues"
+ageing,Ageing and brain disease,T14286,Parkinson's Disease and Spinal Disorders
+ai,Artificial intelligence,T10028,Topic Modeling
+ai,Artificial intelligence,T10036,Advanced Neural Network Applications
+ai,Artificial intelligence,T10052,Medical Image Segmentation Techniques
+ai,Artificial intelligence,T10057,Face and Expression Recognition
+ai,Artificial intelligence,T10181,Natural Language Processing Techniques
+ai,Artificial intelligence,T10201,Speech Recognition and Synthesis
+ai,Artificial intelligence,T10203,Recommender Systems and Techniques
+ai,Artificial intelligence,T10320,Neural Networks and Applications
+ai,Artificial intelligence,T10331,Video Surveillance and Tracking Methods
+ai,Artificial intelligence,T10444,Context-Aware Activity Recognition Systems
+ai,Artificial intelligence,T10456,Multi-Agent Systems and Negotiation
+ai,Artificial intelligence,T10462,Reinforcement Learning in Robotics
+ai,Artificial intelligence,T10502,Advanced Memory and Neural Computing
+ai,Artificial intelligence,T10538,Data Mining Algorithms and Applications
+ai,Artificial intelligence,T10601,Handwritten Text Recognition Techniques
+ai,Artificial intelligence,T10616,Smart Agriculture and AI
+ai,Artificial intelligence,T10627,Advanced Image and Video Retrieval Techniques
+ai,Artificial intelligence,T10637,Advanced Clustering Algorithms Research
+ai,Artificial intelligence,T10664,Sentiment Analysis and Opinion Mining
+ai,Artificial intelligence,T10775,Generative Adversarial Networks and Image Synthesis
+ai,Artificial intelligence,T10812,Human Pose and Action Recognition
+ai,Artificial intelligence,T10824,Image Retrieval and Classification Techniques
+ai,Artificial intelligence,T10860,Speech and Audio Processing
+ai,Artificial intelligence,T10862,AI in cancer detection
+ai,Artificial intelligence,T10906,AI-based Problem Solving and Planning
+ai,Artificial intelligence,T11206,Model Reduction and Neural Networks
+ai,Artificial intelligence,T11273,Advanced Graph Neural Networks
+ai,Artificial intelligence,T11307,Domain Adaptation and Few-Shot Learning
+ai,Artificial intelligence,T11347,Neural Networks Stability and Synchronization
+ai,Artificial intelligence,T11396,Artificial Intelligence in Healthcare
+ai,Artificial intelligence,T11398,Hand Gesture Recognition Systems
+ai,Artificial intelligence,T11439,Video Analysis and Summarization
+ai,Artificial intelligence,T11448,Face recognition and analysis
+ai,Artificial intelligence,T11490,Hydrological Forecasting Using AI
+ai,Artificial intelligence,T11512,Anomaly Detection Techniques and Applications
+ai,Artificial intelligence,T11550,Text and Document Classification Technologies
+ai,Artificial intelligence,T11574,Artificial Intelligence in Games
+ai,Artificial intelligence,T11605,Visual Attention and Saliency Detection
+ai,Artificial intelligence,T11612,Stochastic Gradient Optimization Techniques
+ai,Artificial intelligence,T11636,Artificial Intelligence in Healthcare and Education
+ai,Artificial intelligence,T11652,Imbalanced Data Classification Techniques
+ai,Artificial intelligence,T11689,Adversarial Robustness in Machine Learning
+ai,Artificial intelligence,T11714,Multimodal Machine Learning Applications
+ai,Artificial intelligence,T11775,COVID-19 diagnosis using AI
+ai,Artificial intelligence,T11948,Machine Learning in Materials Science
+ai,Artificial intelligence,T12026,Explainable Artificial Intelligence (XAI)
+ai,Artificial intelligence,T12031,Speech and dialogue systems
+ai,Artificial intelligence,T12072,Machine Learning and Algorithms
+ai,Artificial intelligence,T12101,Advanced Bandit Algorithms Research
+ai,Artificial intelligence,T12254,Machine Learning in Bioinformatics
+ai,Artificial intelligence,T12391,Artificial Immune Systems Applications
+ai,Artificial intelligence,T12422,Radiomics and Machine Learning in Medical Imaging
+ai,Artificial intelligence,T12535,Machine Learning and Data Classification
+ai,Artificial intelligence,T12549,Image and Object Detection Techniques
+ai,Artificial intelligence,T12611,Neural Networks and Reservoir Computing
+ai,Artificial intelligence,T12676,Machine Learning and ELM
+ai,Artificial intelligence,T12761,Data Stream Mining Techniques
+ai,Artificial intelligence,T12794,Adaptive Dynamic Programming Control
+ai,Artificial intelligence,T12814,Gaussian Processes and Bayesian Inference
+ai,Artificial intelligence,T13038,Internet of Things and AI
+ai,Artificial intelligence,T13062,Cognitive Computing and Networks
+ai,Artificial intelligence,T13083,Advanced Text Analysis Techniques
+ai,Artificial intelligence,T13373,Data Mining and Machine Learning Applications
+ai,Artificial intelligence,T13647,AI and Big Data Applications
+ai,Artificial intelligence,T13693,Smart Systems and Machine Learning
+ai,Artificial intelligence,T13702,Machine Learning in Healthcare
+ai,Artificial intelligence,T13904,Artificial Intelligence Applications
+ai,Artificial intelligence,T14174,Artificial Intelligence and Decision Support Systems
+batteries,Batteries and energy storage,T10018,Advancements in Battery Materials
+batteries,Batteries and energy storage,T10179,Supercapacitor Materials and Fabrication
+batteries,Batteries and energy storage,T10281,Advanced Battery Materials and Technologies
+batteries,Batteries and energy storage,T10663,Advanced Battery Technologies Research
+batteries,Batteries and energy storage,T10768,Electric Vehicles and Infrastructure
+batteries,Batteries and energy storage,T10808,Electric and Hybrid Vehicle Technologies
+batteries,Batteries and energy storage,T11690,Advanced battery technologies research
+cancer,Cancer,T10073,Hepatocellular Carcinoma Treatment and Prognosis
+cancer,Cancer,T10124,Prostate Cancer Diagnosis and Treatment
+cancer,Cancer,T10129,Glioma Diagnosis and Treatment
+cancer,Cancer,T10146,Cervical Cancer and HPV Research
+cancer,Cancer,T10158,Cancer Immunotherapy and Biomarkers
+cancer,Cancer,T10178,Cancer survivorship and care
+cancer,Cancer,T10183,Breast Cancer Treatment Studies
+cancer,Cancer,T10185,Lymphoma Diagnosis and Treatment
+cancer,Cancer,T10202,Lung Cancer Diagnosis and Treatment
+cancer,Cancer,T10231,Pancreatic and Hepatic Oncology Research
+cancer,Cancer,T10253,Sarcoma Diagnosis and Treatment
+cancer,Cancer,T10307,Head and Neck Cancer Studies
+cancer,Cancer,T10309,Acute Myeloid Leukemia Research
+cancer,Cancer,T10329,Thyroid Cancer Diagnosis and Treatment
+cancer,Cancer,T10335,Colorectal Cancer Surgical Treatments
+cancer,Cancer,T10336,Cancer Cells and Metastasis
+cancer,Cancer,T10358,Advanced Radiotherapy Techniques
+cancer,Cancer,T10392,Cutaneous Melanoma Detection and Management
+cancer,Cancer,T10417,Lung Cancer Treatments and Mutations
+cancer,Cancer,T10422,Angiogenesis and VEGF in Cancer
+cancer,Cancer,T10433,Carcinogens and Genotoxicity Assessment
+cancer,Cancer,T10449,Renal cell carcinoma treatment
+cancer,Cancer,T10458,Bladder and Urothelial Cancer Treatments
+cancer,Cancer,T10515,Cancer-related molecular mechanisms research
+cancer,Cancer,T10543,Prostate Cancer Treatment and Research
+cancer,Cancer,T10550,Ovarian cancer diagnosis and treatment
+cancer,Cancer,T10552,Colorectal Cancer Screening and Detection
+cancer,Cancer,T10556,Global Cancer Incidence and Screening
+cancer,Cancer,T10583,Cancer-related Molecular Pathways
+cancer,Cancer,T10619,Esophageal Cancer Research and Treatment
+cancer,Cancer,T10631,"Cancer, Hypoxia, and Metabolism"
+cancer,Cancer,T10649,Multiple Myeloma Research and Treatments
+cancer,Cancer,T10668,Endometrial and Cervical Cancer Treatments
+cancer,Cancer,T10685,Viral-associated cancers and disorders
+cancer,Cancer,T10696,Gastric Cancer Management and Outcomes
+cancer,Cancer,T10754,Neuroendocrine Tumor Research Advances
+cancer,Cancer,T10755,HER2/EGFR in Cancer Research
+cancer,Cancer,T10769,BRCA gene mutations in cancer
+cancer,Cancer,T10782,Nanoplatforms for cancer theranostics
+cancer,Cancer,T10862,AI in cancer detection
+cancer,Cancer,T10885,Gene expression and cancer classification
+cancer,Cancer,T10950,Acute Lymphoblastic Leukemia research
+cancer,Cancer,T10952,PI3K/AKT/mTOR signaling in cancer
+cancer,Cancer,T11067,Colorectal Cancer Treatments and Studies
+cancer,Cancer,T11134,Breast Lesions and Carcinomas
+cancer,Cancer,T11141,Childhood Cancer Survivors' Quality of Life
+cancer,Cancer,T11149,Veterinary Oncology Research
+cancer,Cancer,T11157,Chronic Lymphocytic Leukemia Research
+cancer,Cancer,T11176,Radiation Therapy and Dosimetry
+cancer,Cancer,T11215,Chronic Myeloid Leukemia Treatments
+cancer,Cancer,T11287,Cancer Genomics and Diagnostics
+cancer,Cancer,T11297,Ferroptosis and cancer prognosis
+cancer,Cancer,T11306,Nonmelanoma Skin Cancer Studies
+cancer,Cancer,T11313,Immune cells in cancer
+cancer,Cancer,T11339,"Metabolism, Diabetes, and Cancer"
+cancer,Cancer,T11364,Cholangiocarcinoma and Gallbladder Cancer Studies
+cancer,Cancer,T11369,Genetic factors in colorectal cancer
+cancer,Cancer,T11482,RNA modifications and cancer
+cancer,Cancer,T11485,Gastrointestinal Tumor Research and Treatment
+cancer,Cancer,T11491,CAR-T cell therapy research
+cancer,Cancer,T11533,Melanoma and MAPK Pathways
+cancer,Cancer,T11559,Retinoids in leukemia and cellular processes
+cancer,Cancer,T11600,Brain Metastases and Treatment
+cancer,Cancer,T11628,Myeloproliferative Neoplasms: Diagnosis and Treatment
+cancer,Cancer,T11669,Head and Neck Surgical Oncology
+cancer,Cancer,T11752,Cancer Treatment and Pharmacology
+cancer,Cancer,T11829,Mathematical Biology Tumor Growth
+cancer,Cancer,T11845,Cancer therapeutics and mechanisms
+cancer,Cancer,T11868,Cancer and Skin Lesions
+cancer,Cancer,T11885,MRI in cancer diagnosis
+cancer,Cancer,T11914,PARP inhibition in cancer therapy
+cancer,Cancer,T12064,Intraperitoneal and Appendiceal Malignancies
+cancer,Cancer,T12103,Cancer Risks and Factors
+cancer,Cancer,T12108,Management of metastatic bone disease
+cancer,Cancer,T12140,Renal and related cancers
+cancer,Cancer,T12198,Oral health in cancer treatment
+cancer,Cancer,T12226,Neuroblastoma Research and Treatments
+cancer,Cancer,T12334,Lung Cancer Research Studies
+cancer,Cancer,T12356,Bioactive Compounds and Antitumor Agents
+cancer,Cancer,T12379,Cancer Diagnosis and Treatment
+cancer,Cancer,T12387,Galectins and Cancer Biology
+cancer,Cancer,T12465,"Cancer, Lipids, and Metabolism"
+cancer,Cancer,T12695,Urinary and Genital Oncology Studies
+cancer,Cancer,T12702,Brain Tumor Detection and Classification
+cancer,Cancer,T12820,Chromatin Remodeling and Cancer
+cancer,Cancer,T12829,Advanced Breast Cancer Therapies
+cancer,Cancer,T12992,Metastasis and carcinoma case studies
+cancer,Cancer,T12996,Cancer Research and Treatments
+cancer,Cancer,T13077,Cancer-related cognitive impairment studies
+cancer,Cancer,T13110,Colorectal and Anal Carcinomas
+cancer,Cancer,T13123,Advances in Oncology and Radiotherapy
+cancer,Cancer,T13157,Cancer-related gene regulation
+cancer,Cancer,T13383,Tumors and Oncological Cases
+cancer,Cancer,T13434,Cancer Research and Treatment
+cancer,Cancer,T13437,Mechanisms of cancer metastasis
+cancer,Cancer,T13544,Women's cancer prevention and management
+cancer,Cancer,T13779,Cancer Mechanisms and Therapy
+cancer,Cancer,T14135,Cancer and biochemical research
+clean-energy,Clean energy,T10024,TiO2 Photocatalysis and Solar Cells
+clean-energy,Clean energy,T10030,Electrocatalysts for Energy Conversion
+clean-energy,Clean energy,T10045,Organic Electronics and Photovoltaics
+clean-energy,Clean energy,T10088,Thermochemical Biomass Conversion Processes
+clean-energy,Clean energy,T10171,Biofuel production and bioconversion
+clean-energy,Clean energy,T10223,Microgrid Control and Optimization
+clean-energy,Clean energy,T10284,Anaerobic Digestion and Biogas Production
+clean-energy,Clean energy,T10311,Advancements in Solid Oxide Fuel Cells
+clean-energy,Clean energy,T10409,Fuel Cells and Related Materials
+clean-energy,Clean energy,T10468,Photovoltaic System Optimization Techniques
+clean-energy,Clean energy,T10476,Algal biology and biofuel production
+clean-energy,Clean energy,T10507,Biodiesel Production and Applications
+clean-energy,Clean energy,T10603,Smart Grid Energy Management
+clean-energy,Clean energy,T10624,Silicon and Solar Cell Technologies
+clean-energy,Clean energy,T10680,Wind Energy Research and Development
+clean-energy,Clean energy,T10740,Wind Turbine Control Systems
+clean-energy,Clean energy,T10811,Hydrogen Storage and Materials
+clean-energy,Clean energy,T10905,Solar Thermal and Photovoltaic Systems
+clean-energy,Clean energy,T10917,Smart Grid Security and Resilience
+clean-energy,Clean energy,T10967,Carbon Dioxide Capture Technologies
+clean-energy,Clean energy,T11007,Hybrid Renewable Energy Systems
+clean-energy,Clean energy,T11009,Catalysis for Biomass Conversion
+clean-energy,Clean energy,T11225,Geothermal Energy Systems and Applications
+clean-energy,Clean energy,T11231,Microbial Fuel Cells and Bioremediation
+clean-energy,Clean energy,T11250,Wave and Wind Energy Systems
+clean-energy,Clean energy,T11276,Solar Radiation and Photovoltaics
+clean-energy,Clean energy,T11302,CO2 Sequestration and Geologic Interactions
+clean-energy,Clean energy,T11784,CO2 Reduction Techniques and Catalysts
+clean-energy,Clean energy,T12003,Bioenergy crop production and management
+clean-energy,Clean energy,T12008,Solar-Powered Water Purification Methods
+clean-energy,Clean energy,T12271,Renewable energy and sustainable power systems
+clean-energy,Clean energy,T12309,solar cell performance optimization
+clean-energy,Clean energy,T12451,Smart Grid and Power Systems
+clean-energy,Clean energy,T12838,Photovoltaic Systems and Sustainability
+clean-energy,Clean energy,T13298,Solar Energy Systems and Technologies
+clean-energy,Clean energy,T14444,Power Systems and Renewable Energy
+clean-energy,Clean energy,T14481,Renewable Energy and Sustainability
+cybersecurity,Cybersecurity,T10020,Quantum Information and Cryptography
+cybersecurity,Cybersecurity,T10237,Cryptography and Data Security
+cybersecurity,Cybersecurity,T10270,Blockchain Technology Applications and Security
+cybersecurity,Cybersecurity,T10388,Advanced Steganography and Watermarking Techniques
+cybersecurity,Cybersecurity,T10400,Network Security and Intrusion Detection
+cybersecurity,Cybersecurity,T10734,Information and Cyber Security
+cybersecurity,Cybersecurity,T10764,Privacy-Preserving Technologies in Data
+cybersecurity,Cybersecurity,T10828,Biometric Identification and Security
+cybersecurity,Cybersecurity,T10917,Smart Grid Security and Resilience
+cybersecurity,Cybersecurity,T10951,Cryptographic Implementations and Security
+cybersecurity,Cybersecurity,T10964,Wireless Communication Security Techniques
+cybersecurity,Cybersecurity,T11017,Chaos-based Image/Signal Encryption
+cybersecurity,Cybersecurity,T11130,Coding theory and cryptography
+cybersecurity,Cybersecurity,T11241,Advanced Malware Detection Techniques
+cybersecurity,Cybersecurity,T11424,Security and Verification in Computing
+cybersecurity,Cybersecurity,T11498,Security in Wireless Sensor Networks
+cybersecurity,Cybersecurity,T11504,Advanced Authentication Protocols Security
+cybersecurity,Cybersecurity,T11614,Cloud Data Security Solutions
+cybersecurity,Cybersecurity,T11644,Spam and Phishing Detection
+cybersecurity,Cybersecurity,T11693,Cryptography and Residue Arithmetic
+cybersecurity,Cybersecurity,T11800,User Authentication and Security Systems
+cybersecurity,Cybersecurity,T12034,Digital and Cyber Forensics
+cybersecurity,Cybersecurity,T12122,Physical Unclonable Functions (PUFs) and Hardware Security
+cybersecurity,Cybersecurity,T12479,Web Application Security Vulnerabilities
+cybersecurity,Cybersecurity,T13983,Cybersecurity and Information Systems
+cybersecurity,Cybersecurity,T13999,Digital Rights Management and Security
+food-farming,Food and farming,T10098,Ruminant Nutrition and Digestive Physiology
+food-farming,Food and farming,T10135,Insect-Plant Interactions and Control
+food-farming,Food and farming,T10140,Food composition and properties
+food-farming,Food and farming,T10141,Probiotics and Fermented Foods
+food-farming,Food and farming,T10152,Animal Nutrition and Physiology
+food-farming,Food and farming,T10333,Meat and Animal Product Quality
+food-farming,Food and farming,T10411,Proteins in Food Systems
+food-farming,Food and farming,T10439,Climate change impacts on agriculture
+food-farming,Food and farming,T10450,Aquaculture Nutrition and Growth
+food-farming,Food and farming,T10473,Postharvest Quality and Shelf Life Management
+food-farming,Food and farming,T10494,Plant Virus Research Studies
+food-farming,Food and farming,T10520,Mycotoxins in Agriculture and Food
+food-farming,Food and farming,T10584,Reproductive Physiology in Livestock
+food-farming,Food and farming,T10616,Smart Agriculture and AI
+food-farming,Food and farming,T10650,Food Drying and Modeling
+food-farming,Food and farming,T10733,Wheat and Barley Genetics and Pathology
+food-farming,Food and farming,T10750,Fermentation and Sensory Analysis
+food-farming,Food and farming,T10774,Weed Control and Herbicide Applications
+food-farming,Food and farming,T10900,Listeria monocytogenes in Food Safety
+food-farming,Food and farming,T11065,Insect Pest Control Strategies
+food-farming,Food and farming,T11066,Organic Food and Agriculture
+food-farming,Food and farming,T11179,Nematode management and characterization studies
+food-farming,Food and farming,T11226,Milk Quality and Mastitis in Dairy Cows
+food-farming,Food and farming,T11229,Genetics and Plant Breeding
+food-farming,Food and farming,T11404,Irrigation Practices and Water Management
+food-farming,Food and farming,T11418,Plant Micronutrient Interactions and Effects
+food-farming,Food and farming,T11423,Pesticide Residue Analysis and Safety
+food-farming,Food and farming,T11426,Genetically Modified Organisms Research
+food-farming,Food and farming,T11436,Entomopathogenic Microorganisms in Pest Control
+food-farming,Food and farming,T11470,Legume Nitrogen Fixing Symbiosis
+food-farming,Food and farming,T11546,Plant Physiology and Cultivation Studies
+food-farming,Food and farming,T11560,Animal Disease Management and Epidemiology
+food-farming,Food and farming,T11578,Plant Pathogenic Bacteria Studies
+food-farming,Food and farming,T11641,Insect and Pesticide Research
+food-farming,Food and farming,T11745,Potato Plant Research
+food-farming,Food and farming,T11750,Phytoplasmas and Hemiptera pathogens
+food-farming,Food and farming,T11771,Plant Pathogens and Resistance
+food-farming,Food and farming,T11796,Horticultural and Viticultural Research
+food-farming,Food and farming,T11900,Fungal Plant Pathogen Control
+food-farming,Food and farming,T11957,Food Safety and Hygiene
+food-farming,Food and farming,T11979,Garlic and Onion Studies
+food-farming,Food and farming,T12045,Rice Cultivation and Yield Improvement
+food-farming,Food and farming,T12048,Microencapsulation and Drying Processes
+food-farming,Food and farming,T12093,Greenhouse Technology and Climate Control
+food-farming,Food and farming,T12113,Growth and nutrition in plants
+food-farming,Food and farming,T12115,Genetic and Environmental Crop Studies
+food-farming,Food and farming,T12201,Agricultural Engineering and Mechanization
+food-farming,Food and farming,T12243,Research in Cotton Cultivation
+food-farming,Food and farming,T12253,Urban Agriculture and Sustainability
+food-farming,Food and farming,T12294,Agricultural Science and Fertilization
+food-farming,Food and farming,T12305,Cassava research and cyanide
+food-farming,Food and farming,T12310,Crop Yield and Soil Fertility
+food-farming,Food and farming,T12321,Insect Pheromone Research and Control
+food-farming,Food and farming,T12322,Animal health and immunology
+food-farming,Food and farming,T12344,Silicon Effects in Agriculture
+food-farming,Food and farming,T12349,Food Chemistry and Fat Analysis
+food-farming,Food and farming,T12365,Effects of Environmental Stressors on Livestock
+food-farming,Food and farming,T12385,Food Quality and Safety Studies
+food-farming,Food and farming,T12407,Plant Growth Enhancement Techniques
+food-farming,Food and farming,T12431,Sugarcane Cultivation and Processing
+food-farming,Food and farming,T12436,Agronomic Practices and Intercropping Systems
+food-farming,Food and farming,T12475,Plant Parasitism and Resistance
+food-farming,Food and farming,T12486,Food Supply Chain Traceability
+food-farming,Food and farming,T12489,Microbial Metabolites in Food Biotechnology
+food-farming,Food and farming,T12566,Nitrogen and Sulfur Effects on Brassica
+food-farming,Food and farming,T12571,Soybean genetics and cultivation
+food-farming,Food and farming,T12583,Food Waste Reduction and Sustainability
+food-farming,Food and farming,T12605,Berry genetics and cultivation research
+food-farming,Food and farming,T12642,Polymer-Based Agricultural Enhancements
+food-farming,Food and farming,T12660,Plant Disease Management Techniques
+food-farming,Food and farming,T12674,"Rabbits: Nutrition, Reproduction, Health"
+food-farming,Food and farming,T12691,Coccidia and coccidiosis research
+food-farming,Food and farming,T12742,Sunflower and Safflower Cultivation
+food-farming,Food and farming,T12754,Plant Growth and Agriculture Techniques
+food-farming,Food and farming,T12771,Plant pathogens and resistance mechanisms
+food-farming,Food and farming,T12792,Soil Management and Crop Yield
+food-farming,Food and farming,T12795,Banana Cultivation and Research
+food-farming,Food and farming,T12828,Plant Genetic and Mutation Studies
+food-farming,Food and farming,T12834,Flowering Plant Growth and Cultivation
+food-farming,Food and farming,T12855,Peanut Plant Research Studies
+food-farming,Food and farming,T12856,Transgenic Plants and Applications
+food-farming,Food and farming,T12858,Plant Disease Resistance and Genetics
+food-farming,Food and farming,T12894,Date Palm Research Studies
+food-farming,Food and farming,T12944,Animal Nutrition and Health
+food-farming,Food and farming,T13008,Agricultural Practices and Plant Genetics
+food-farming,Food and farming,T13009,Agroforestry and silvopastoral systems
+food-farming,Food and farming,T13010,Agriculture and Agroindustry Studies
+food-farming,Food and farming,T13069,Cocoa and Sweet Potato Agronomy
+food-farming,Food and farming,T13125,Agricultural pest management studies
+food-farming,Food and farming,T13142,GABA and Rice Research
+food-farming,Food and farming,T13214,Powdery Mildew Fungal Diseases
+food-farming,Food and farming,T13246,"Agriculture, Plant Science, Crop Management"
+food-farming,Food and farming,T13294,Livestock and Poultry Management
+food-farming,Food and farming,T13358,Livestock Management and Performance Improvement
+food-farming,Food and farming,T13391,Innovations in Aquaponics and Hydroponics Systems
+food-farming,Food and farming,T13479,Food Science and Nutritional Studies
+food-farming,Food and farming,T13591,Pasture and Agricultural Systems
+food-farming,Food and farming,T13628,Agricultural Productivity and Crop Improvement
+food-farming,Food and farming,T13688,Shallot Cultivation and Analysis
+food-farming,Food and farming,T13838,Plant and soil sciences
+food-farming,Food and farming,T13871,Melamine detection and toxicity
+food-farming,Food and farming,T13899,Agricultural Systems and Practices
+food-farming,Food and farming,T14010,Food Industry and Aquatic Biology
+food-farming,Food and farming,T14127,Food and Agricultural Sciences
+food-farming,Food and farming,T14137,"Agriculture, Soil, Plant Science"
+food-farming,Food and farming,T14272,Agricultural and Food Production Studies
+food-farming,Food and farming,T14405,Fisheries and Aquaculture Studies
+food-farming,Food and farming,T14499,Livestock Farming and Management
+genomics,Genomics and gene therapy,T10015,Genomics and Phylogenetic Studies
+genomics,Genomics and gene therapy,T10222,Genomics and Chromatin Dynamics
+genomics,Genomics and gene therapy,T10261,Genetic Associations and Epidemiology
+genomics,Genomics and gene therapy,T10505,Pluripotent Stem Cells Research
+genomics,Genomics and gene therapy,T10521,RNA and protein synthesis mechanisms
+genomics,Genomics and gene therapy,T10604,RNA Research and Splicing
+genomics,Genomics and gene therapy,T10613,Virus-based gene therapy research
+genomics,Genomics and gene therapy,T10725,RNA Interference and Gene Delivery
+genomics,Genomics and gene therapy,T10878,CRISPR and Genetic Engineering
+genomics,Genomics and gene therapy,T10885,Gene expression and cancer classification
+genomics,Genomics and gene therapy,T10887,Bioinformatics and Genomic Networks
+genomics,Genomics and gene therapy,T11213,Genomic variations and chromosomal abnormalities
+genomics,Genomics and gene therapy,T11287,Cancer Genomics and Diagnostics
+genomics,Genomics and gene therapy,T11289,Single-cell and spatial transcriptomics
+genomics,Genomics and gene therapy,T11482,RNA modifications and cancer
+genomics,Genomics and gene therapy,T11491,CAR-T cell therapy research
+genomics,Genomics and gene therapy,T11642,Genomics and Rare Diseases
+genomics,Genomics and gene therapy,T11970,Molecular Biology Techniques and Applications
+genomics,Genomics and gene therapy,T12610,RNA regulation and disease
+genomics,Genomics and gene therapy,T13664,Genome Rearrangement Algorithms
+infection,Infection and vaccines,T10038,Tuberculosis Research and Epidemiology
+infection,Infection and vaccines,T10041,COVID-19 Clinical Research Studies
+infection,Infection and vaccines,T10082,HIV/AIDS Research and Interventions
+infection,Infection and vaccines,T10091,Malaria Research and Control
+infection,Infection and vaccines,T10112,HIV Research and Treatment
+infection,Infection and vaccines,T10118,SARS-CoV-2 and COVID-19 Research
+infection,Infection and vaccines,T10147,Antibiotic Resistance in Bacteria
+infection,Infection and vaccines,T10150,Antifungal resistance and susceptibility
+infection,Infection and vaccines,T10151,Hepatitis C virus research
+infection,Infection and vaccines,T10166,Mosquito-borne diseases and control
+infection,Infection and vaccines,T10167,Influenza Virus Research Studies
+infection,Infection and vaccines,T10195,Antimicrobial Resistance in Staphylococcus
+infection,Infection and vaccines,T10218,Sepsis Diagnosis and Treatment
+infection,Infection and vaccines,T10276,Helicobacter pylori-related gastroenterology studies
+infection,Infection and vaccines,T10296,Vector-borne infectious diseases
+infection,Infection and vaccines,T10340,Hepatitis B Virus Studies
+infection,Infection and vaccines,T10410,COVID-19 epidemiological studies
+infection,Infection and vaccines,T10428,Reproductive tract infections research
+infection,Infection and vaccines,T10486,Salmonella and Campylobacter epidemiology
+infection,Infection and vaccines,T10526,HIV/AIDS drug development and treatment
+infection,Infection and vaccines,T10625,Herpesvirus Infections and Treatments
+infection,Infection and vaccines,T10654,Pneumonia and Respiratory Infections
+infection,Infection and vaccines,T10823,Research on Leishmaniasis Studies
+infection,Infection and vaccines,T10873,Bacterial Infections and Vaccines
+infection,Infection and vaccines,T10890,Trypanosoma species research and implications
+infection,Infection and vaccines,T10897,Antibiotic Use and Resistance
+infection,Infection and vaccines,T10900,Listeria monocytogenes in Food Safety
+infection,Infection and vaccines,T10976,Viral gastroenteritis research and epidemiology
+infection,Infection and vaccines,T10981,Cytomegalovirus and herpesvirus research
+infection,Infection and vaccines,T10990,Infection Control and Ventilation
+infection,Infection and vaccines,T11000,Infection Control in Healthcare
+infection,Infection and vaccines,T11036,Antibiotics Pharmacokinetics and Efficacy
+infection,Infection and vaccines,T11037,Fungal Infections and Studies
+infection,Infection and vaccines,T11074,Helminth infection and control
+infection,Infection and vaccines,T11080,Surgical site infection prevention
+infection,Infection and vaccines,T11086,Parasitic Infections and Diagnostics
+infection,Infection and vaccines,T11112,Viral Infections and Immunology Research
+infection,Infection and vaccines,T11135,Virology and Viral Diseases
+infection,Infection and vaccines,T11153,Streptococcal Infections and Treatments
+infection,Infection and vaccines,T11154,Parasitic infections in humans and animals
+infection,Infection and vaccines,T11155,Toxoplasma gondii Research Studies
+infection,Infection and vaccines,T11232,Urinary Tract Infections Management
+infection,Infection and vaccines,T11243,Respiratory viral infections research
+infection,Infection and vaccines,T11288,Clostridium difficile and Clostridium perfringens research
+infection,Infection and vaccines,T11293,Orthopedic Infections and Treatments
+infection,Infection and vaccines,T11296,COVID-19 and healthcare impacts
+infection,Infection and vaccines,T11316,Mycobacterium research and diagnosis
+infection,Infection and vaccines,T11368,Long-Term Effects of COVID-19
+infection,Infection and vaccines,T11381,Infectious Diseases and Tuberculosis
+infection,Infection and vaccines,T11495,Animal Virus Infections Studies
+infection,Infection and vaccines,T11515,Bacillus and Francisella bacterial research
+infection,Infection and vaccines,T11551,Infective Endocarditis Diagnosis and Management
+infection,Infection and vaccines,T11581,Viral Infections and Outbreaks Research
+infection,Infection and vaccines,T11655,HIV-related health complications and treatments
+infection,Infection and vaccines,T11663,Viral Infectious Diseases and Gene Expression in Insects
+infection,Infection and vaccines,T11681,Nosocomial Infections in ICU
+infection,Infection and vaccines,T11684,Vibrio bacteria research studies
+infection,Infection and vaccines,T11688,Microbial infections and disease research
+infection,Infection and vaccines,T11702,Parasitic Diseases Research and Treatment
+infection,Infection and vaccines,T11754,SARS-CoV-2 detection and testing
+infection,Infection and vaccines,T11767,Poxvirus research and outbreaks
+infection,Infection and vaccines,T11780,Rabies epidemiology and control
+infection,Infection and vaccines,T11826,Ocular Infections and Treatments
+infection,Infection and vaccines,T11827,Polyomavirus and related diseases
+infection,Infection and vaccines,T11860,"HIV, Drug Use, Sexual Risk"
+infection,Infection and vaccines,T11899,"Brucella: diagnosis, epidemiology, treatment"
+infection,Infection and vaccines,T11916,Legionella and Acanthamoeba research
+infection,Infection and vaccines,T11934,Syphilis Diagnosis and Treatment
+infection,Infection and vaccines,T11961,Neonatal and Maternal Infections
+infection,Infection and vaccines,T11987,COVID-19 Impact on Reproduction
+infection,Infection and vaccines,T12025,Hepatitis Viruses Studies and Epidemiology
+infection,Infection and vaccines,T12047,Viral Infections and Vectors
+infection,Infection and vaccines,T12107,Leprosy Research and Treatment
+infection,Infection and vaccines,T12167,Bacterial Identification and Susceptibility Testing
+infection,Infection and vaccines,T12172,Neutropenia and Cancer Infections
+infection,Infection and vaccines,T12223,Leptospirosis research and findings
+infection,Infection and vaccines,T12232,"Yersinia bacterium, plague, ectoparasites research"
+infection,Infection and vaccines,T12317,Actinomycetales infections and treatment
+infection,Infection and vaccines,T12369,Pneumocystis jirovecii pneumonia detection and treatment
+infection,Infection and vaccines,T12453,Infectious Aortic and Vascular Conditions
+infection,Infection and vaccines,T12463,Amoebic Infections and Treatments
+infection,Infection and vaccines,T12492,Zoonotic diseases and public health
+infection,Infection and vaccines,T12499,"Diphtheria, Corynebacterium, and Tetanus"
+infection,Infection and vaccines,T12576,vaccines and immunoinformatics approaches
+infection,Infection and vaccines,T12578,Diagnosis and treatment of tuberculosis
+infection,Infection and vaccines,T12733,Vector-Borne Animal Diseases
+infection,Infection and vaccines,T12824,Infections and bacterial resistance
+infection,Infection and vaccines,T12833,Bartonella species infections research
+infection,Infection and vaccines,T12849,Parvovirus B19 Infection Studies
+infection,Infection and vaccines,T12914,Infectious Disease Case Reports and Treatments
+infection,Infection and vaccines,T12951,Burkholderia infections and melioidosis
+infection,Infection and vaccines,T13201,Infectious Encephalopathies and Encephalitis
+infection,Infection and vaccines,T13385,Infectious Diseases and Mycology
+infection,Infection and vaccines,T13410,Immune responses and vaccinations
+infection,Infection and vaccines,T13761,HIV/AIDS oral health manifestations
+infection,Infection and vaccines,T13791,Veterinary medicine and infectious diseases
+infection,Infection and vaccines,T13849,Enterobacteriaceae and Cronobacter Research
+medtech,Medical devices and imaging,T10350,Electronic Health Records Systems
+medtech,Medical devices and imaging,T10359,Dental Implant Techniques and Outcomes
+medtech,Medical devices and imaging,T10372,Cardiac Imaging and Diagnostics
+medtech,Medical devices and imaging,T10378,Advanced MRI Techniques and Applications
+medtech,Medical devices and imaging,T10512,Orthopaedic implants and arthroplasty
+medtech,Medical devices and imaging,T10522,Medical Imaging Techniques and Applications
+medtech,Medical devices and imaging,T10598,Cardiac pacing and defibrillation studies
+medtech,Medical devices and imaging,T10641,Central Venous Catheters and Hemodialysis
+medtech,Medical devices and imaging,T10675,Mechanical Circulatory Support Devices
+medtech,Medical devices and imaging,T10727,Ultrasound Imaging and Elastography
+medtech,Medical devices and imaging,T10844,Radiation Dose and Imaging
+medtech,Medical devices and imaging,T10912,Telemedicine and Telehealth Implementation
+medtech,Medical devices and imaging,T10977,Optical Imaging and Spectroscopy Techniques
+medtech,Medical devices and imaging,T11021,ECG Monitoring and Analysis
+medtech,Medical devices and imaging,T11023,Prosthetics and Rehabilitation Robotics
+medtech,Medical devices and imaging,T11196,Non-Invasive Vital Sign Monitoring
+medtech,Medical devices and imaging,T11304,Advanced Neuroimaging Techniques and Applications
+medtech,Medical devices and imaging,T11361,Digital Radiography and Breast Imaging
+medtech,Medical devices and imaging,T11363,Dental Radiography and Imaging
+medtech,Medical devices and imaging,T11438,Retinal Imaging and Analysis
+medtech,Medical devices and imaging,T11446,Mobile Health and mHealth Applications
+medtech,Medical devices and imaging,T11569,Optical Coherence Tomography Applications
+medtech,Medical devices and imaging,T11738,Ultrasound in Clinical Applications
+medtech,Medical devices and imaging,T11932,Wireless Body Area Networks
+medtech,Medical devices and imaging,T12015,Photoacoustic and Ultrasonic Imaging
+medtech,Medical devices and imaging,T12386,Advanced X-ray and CT Imaging
+medtech,Medical devices and imaging,T12419,Phonocardiography and Auscultation Techniques
+medtech,Medical devices and imaging,T12422,Radiomics and Machine Learning in Medical Imaging
+medtech,Medical devices and imaging,T12906,Surgical Sutures and Adhesives
+medtech,Medical devices and imaging,T12994,Infrared Thermography in Medicine
+medtech,Medical devices and imaging,T13243,Innovation in Digital Healthcare Systems
+medtech,Medical devices and imaging,T13248,Healthcare Technology and Patient Monitoring
+medtech,Medical devices and imaging,T13759,Medical Imaging and Pathology Studies
+medtech,Medical devices and imaging,T13953,Digital Imaging in Medicine
+medtech,Medical devices and imaging,T14189,Intravenous Infusion Technology and Safety
+medtech,Medical devices and imaging,T14510,Medical Imaging and Analysis
+metabolic,"Obesity, diabetes and metabolism",T10027,"Diabetes, Cardiovascular Risks, and Lipoproteins"
+metabolic,"Obesity, diabetes and metabolism",T10401,Diabetes Treatment and Management
+metabolic,"Obesity, diabetes and metabolism",T10408,Chronic Kidney Disease and Diabetes
+metabolic,"Obesity, diabetes and metabolism",T10489,Regulation of Appetite and Obesity
+metabolic,"Obesity, diabetes and metabolism",T10560,Diabetes Management and Research
+metabolic,"Obesity, diabetes and metabolism",T10569,Bariatric Surgery and Outcomes
+metabolic,"Obesity, diabetes and metabolism",T10673,Gestational Diabetes Research and Management
+metabolic,"Obesity, diabetes and metabolism",T10793,Diabetes Management and Education
+metabolic,"Obesity, diabetes and metabolism",T10839,Pancreatic function and diabetes
+metabolic,"Obesity, diabetes and metabolism",T11171,Diabetes and associated disorders
+metabolic,"Obesity, diabetes and metabolism",T11227,Diabetic Foot Ulcer Assessment and Management
+metabolic,"Obesity, diabetes and metabolism",T11339,"Metabolism, Diabetes, and Cancer"
+metabolic,"Obesity, diabetes and metabolism",T11623,Hyperglycemia and glycemic control in critically ill and hospitalized patients
+metabolic,"Obesity, diabetes and metabolism",T12066,Obesity and Health Practices
+metabolic,"Obesity, diabetes and metabolism",T12539,Pharmacology and Obesity Treatment
+mobility,Electric and self-driving vehicles,T10370,Traffic and Road Safety
+mobility,Electric and self-driving vehicles,T10524,Traffic control and management
+mobility,Electric and self-driving vehicles,T10761,Vehicular Ad Hoc Networks (VANETs)
+mobility,Electric and self-driving vehicles,T10842,Railway Engineering and Dynamics
+mobility,Electric and self-driving vehicles,T11099,Autonomous Vehicle Technology and Safety
+mobility,Electric and self-driving vehicles,T11133,UAV Applications and Optimization
+mobility,Electric and self-driving vehicles,T11344,Traffic Prediction and Management Techniques
+mobility,Electric and self-driving vehicles,T11489,Air Traffic Management and Optimization
+mobility,Electric and self-driving vehicles,T11568,Railway Systems and Energy Efficiency
+mobility,Electric and self-driving vehicles,T11942,Transportation and Mobility Innovations
+mobility,Electric and self-driving vehicles,T12406,IoT and GPS-based Vehicle Safety Systems
+mobility,Electric and self-driving vehicles,T13295,Safety Systems Engineering in Autonomy
+mobility,Electric and self-driving vehicles,T13615,Transportation Systems and Safety
+mobility,Electric and self-driving vehicles,T14204,Railway Systems and Materials Science
+nuclear,Nuclear energy,T10346,Magnetic confinement fusion research
+nuclear,Nuclear energy,T10592,Fusion materials and technologies
+nuclear,Nuclear energy,T10597,Nuclear reactor physics and engineering
+nuclear,Nuclear energy,T11242,Nuclear Materials and Properties
+nuclear,Nuclear energy,T12506,Nuclear materials and radiation effects
+nuclear,Nuclear energy,T12560,Nuclear Engineering Thermal-Hydraulics
+nuclear,Nuclear energy,T13209,Cold Fusion and Nuclear Reactions
+nuclear,Nuclear energy,T13465,"Graphite, nuclear technology, radiation studies"
+nuclear,Nuclear energy,T13769,Fusion and Plasma Physics Studies
+nuclear,Nuclear energy,T13923,Nuclear and radioactivity studies
+oil-gas,Oil and gas,T10399,Hydrocarbon exploration and reservoir analysis
+oil-gas,Oil and gas,T10491,Enhanced Oil Recovery Techniques
+oil-gas,Oil and gas,T10635,Hydraulic Fracturing and Reservoir Analysis
+oil-gas,Oil and gas,T10892,Drilling and Well Engineering
+oil-gas,Oil and gas,T11351,Catalysis and Hydrodesulfurization Studies
+oil-gas,Oil and gas,T11630,Petroleum Processing and Analysis
+oil-gas,Oil and gas,T11801,Reservoir Engineering and Simulation Methods
+oil-gas,Oil and gas,T13050,Oil and Gas Production Techniques
+oil-gas,Oil and gas,T14224,"Oil, Gas, and Environmental Issues"
+quantum,Quantum technology,T10020,Quantum Information and Cryptography
+quantum,Quantum technology,T10682,Quantum Computing Algorithms and Architecture
+robotics,Robotics and automation,T10191,Robotics and Sensor-Based Localization
+robotics,Robotics and automation,T10462,Reinforcement Learning in Robotics
+robotics,Robotics and automation,T10571,Robotic Mechanisms and Dynamics
+robotics,Robotics and automation,T10586,Robotic Path Planning Algorithms
+robotics,Robotics and automation,T10653,Robot Manipulation and Learning
+robotics,Robotics and automation,T10868,Soft Robotics and Applications
+robotics,Robotics and automation,T10879,Robotic Locomotion and Control
+robotics,Robotics and automation,T11023,Prosthetics and Rehabilitation Robotics
+robotics,Robotics and automation,T11486,Micro and Nano Robotics
+robotics,Robotics and automation,T11615,Control and Dynamics of Mobile Robots
+robotics,Robotics and automation,T11687,Teleoperation and Haptic Systems
+robotics,Robotics and automation,T12784,Modular Robots and Swarm Intelligence
+robotics,Robotics and automation,T13344,Industrial Automation and Control Systems
+robotics,Robotics and automation,T13382,Robotics and Automated Systems
+robotics,Robotics and automation,T13715,Power Line Inspection Robots
+semiconductors,Semiconductors,T10022,Semiconductor Quantum Structures and Devices
+semiconductors,Semiconductors,T10099,GaN-based semiconductor devices and materials
+semiconductors,Semiconductors,T10187,Radio Frequency Integrated Circuit Design
+semiconductors,Semiconductors,T10323,Analog and Mixed-Signal Circuit Design
+semiconductors,Semiconductors,T10361,Silicon Carbide Semiconductor Technologies
+semiconductors,Semiconductors,T10363,Low-power high-performance VLSI design
+semiconductors,Semiconductors,T10460,Electronic Packaging and Soldering Technologies
+semiconductors,Semiconductors,T10472,Semiconductor materials and devices
+semiconductors,Semiconductors,T10502,Advanced Memory and Neural Computing
+semiconductors,Semiconductors,T10558,Advancements in Semiconductor Devices and Circuit Design
+semiconductors,Semiconductors,T10590,Chalcogenide Semiconductor Thin Films
+semiconductors,Semiconductors,T10623,Thin-Film Transistor Technologies
+semiconductors,Semiconductors,T11032,VLSI and Analog Circuit Testing
+semiconductors,Semiconductors,T11338,Advancements in Photolithography Techniques
+semiconductors,Semiconductors,T11522,VLSI and FPGA Design Techniques
+semiconductors,Semiconductors,T11527,3D IC and TSV technologies
+semiconductors,Semiconductors,T11637,Advanced Semiconductor Detectors and Materials
+semiconductors,Semiconductors,T11661,Copper Interconnects and Reliability
+semiconductors,Semiconductors,T11853,Semiconductor materials and interfaces
+semiconductors,Semiconductors,T11992,CCD and CMOS Imaging Sensors
+semiconductors,Semiconductors,T12224,Nanofabrication and Lithography Techniques
+semiconductors,Semiconductors,T12529,Ga2O3 and related materials
+semiconductors,Semiconductors,T12808,Ferroelectric and Negative Capacitance Devices
+semiconductors,Semiconductors,T13889,Advanced Materials and Semiconductor Technologies
+semiconductors,Semiconductors,T14117,Integrated Circuits and Semiconductor Failure Analysis
+space,Space,T10655,GNSS positioning and interference
+space,Space,T11082,Spacecraft Dynamics and Control
+space,Space,T11701,Space Satellite Systems and Control
+space,Space,T12042,Satellite Communication Systems
+space,Space,T12449,Spacecraft Design and Technology
+space,Space,T12513,Rocket and propulsion systems research
+space,Space,T12717,Space exploration and regulation
+space,Space,T13200,Spacecraft and Cryogenic Technologies
+space,Space,T13436,Space Technology and Applications
+space,Space,T14214,Space Exploration and Technology
+water-waste,"Water, waste and recycling",T10016,Adsorption and biosorption for pollutant removal
+water-waste,"Water, waste and recycling",T10197,Membrane Separation Technologies
+water-waste,"Water, waste and recycling",T10210,Advanced oxidation water treatment
+water-waste,"Water, waste and recycling",T10284,Anaerobic Digestion and Biogas Production
+water-waste,"Water, waste and recycling",T10324,Microbial bioremediation and biosurfactants
+water-waste,"Water, waste and recycling",T10564,Wastewater Treatment and Nitrogen Removal
+water-waste,"Water, waste and recycling",T10710,Arsenic contamination and mitigation
+water-waste,"Water, waste and recycling",T10753,Microplastics and Plastic Pollution
+water-waste,"Water, waste and recycling",T11108,Municipal Solid Waste Management
+water-waste,"Water, waste and recycling",T11136,Enzyme-mediated dye degradation
+water-waste,"Water, waste and recycling",T11188,Coagulation and Flocculation Studies
+water-waste,"Water, waste and recycling",T11231,Microbial Fuel Cells and Bioremediation
+water-waste,"Water, waste and recycling",T11275,Composting and Vermicomposting Techniques
+water-waste,"Water, waste and recycling",T11493,Water Treatment and Disinfection
+water-waste,"Water, waste and recycling",T11624,Constructed Wetlands for Wastewater Treatment
+water-waste,"Water, waste and recycling",T11672,Recycling and utilization of industrial and municipal waste in materials production
+water-waste,"Water, waste and recycling",T11781,Wastewater Treatment and Reuse
+water-waste,"Water, waste and recycling",T11821,Odor and Emission Control Technologies
+water-waste,"Water, waste and recycling",T11869,Per- and polyfluoroalkyl substances research
+water-waste,"Water, waste and recycling",T11923,Mine drainage and remediation techniques
+water-waste,"Water, waste and recycling",T11952,Landfill Environmental Impact Studies
+water-waste,"Water, waste and recycling",T11969,Fluoride Effects and Removal
+water-waste,"Water, waste and recycling",T12008,Solar-Powered Water Purification Methods
+water-waste,"Water, waste and recycling",T12017,Recycling and Waste Management Techniques
+water-waste,"Water, waste and recycling",T12078,Environmental remediation with nanomaterials
+water-waste,"Water, waste and recycling",T12316,Oil Spill Detection and Mitigation
+water-waste,"Water, waste and recycling",T12425,Industrial Gas Emission Control
+water-waste,"Water, waste and recycling",T12780,Heavy Metal Pollution Remediation
+water-waste,"Water, waste and recycling",T12920,Healthcare and Environmental Waste Management
+water-waste,"Water, waste and recycling",T13790,Waste Management and Environmental Impact
+water-waste,"Water, waste and recycling",T14179,Waste Management and Recycling
+water-waste,"Water, waste and recycling",T14252,Water and Wastewater Treatment
+wireless,"5G, 6G and wireless",T10069,Antenna Design and Analysis
+wireless,"5G, 6G and wireless",T10080,Energy Efficient Wireless Sensor Networks
+wireless,"5G, 6G and wireless",T10125,Advanced Wireless Communication Techniques
+wireless,"5G, 6G and wireless",T10148,Advanced MIMO Systems Optimization
+wireless,"5G, 6G and wireless",T10232,Optical Network Technologies
+wireless,"5G, 6G and wireless",T10246,Mobile Ad Hoc Networks
+wireless,"5G, 6G and wireless",T10273,IoT and Edge/Fog Computing
+wireless,"5G, 6G and wireless",T10575,Wireless Communication Networks Research
+wireless,"5G, 6G and wireless",T10579,Cognitive Radio Networks and Spectrum Sensing
+wireless,"5G, 6G and wireless",T10714,Software-Defined Networks and 5G
+wireless,"5G, 6G and wireless",T10761,Vehicular Ad Hoc Networks (VANETs)
+wireless,"5G, 6G and wireless",T10767,Advanced Photonic Communication Systems
+wireless,"5G, 6G and wireless",T10796,Cooperative Communication and Network Coding
+wireless,"5G, 6G and wireless",T10847,Advanced Optical Network Technologies
+wireless,"5G, 6G and wireless",T10851,Optical Wireless Communication Technologies
+wireless,"5G, 6G and wireless",T10936,Millimeter-Wave Propagation and Modeling
+wireless,"5G, 6G and wireless",T10964,Wireless Communication Security Techniques
+wireless,"5G, 6G and wireless",T11158,Wireless Networks and Protocols
+wireless,"5G, 6G and wireless",T11383,Advanced Antenna and Metasurface Technologies
+wireless,"5G, 6G and wireless",T11392,Energy Harvesting in Wireless Networks
+wireless,"5G, 6G and wireless",T11409,Advanced Wireless Network Optimization
+wireless,"5G, 6G and wireless",T11458,Advanced Wireless Communication Technologies
+wireless,"5G, 6G and wireless",T11498,Security in Wireless Sensor Networks
+wireless,"5G, 6G and wireless",T11873,PAPR reduction in OFDM
+wireless,"5G, 6G and wireless",T11932,Wireless Body Area Networks
+wireless,"5G, 6G and wireless",T11946,Antenna Design and Optimization
+wireless,"5G, 6G and wireless",T12024,Ultra-Wideband Communications Technology
+wireless,"5G, 6G and wireless",T12079,IoT Networks and Protocols
+wireless,"5G, 6G and wireless",T12222,IoT-based Smart Home Systems
+wireless,"5G, 6G and wireless",T12791,Full-Duplex Wireless Communications
+wireless,"5G, 6G and wireless",T12801,Bluetooth and Wireless Communication Technologies
+wireless,"5G, 6G and wireless",T13038,Internet of Things and AI
+wireless,"5G, 6G and wireless",T13121,Radio Wave Propagation Studies
+wireless,"5G, 6G and wireless",T13420,Arduino and IoT Applications
+wireless,"5G, 6G and wireless",T13535,Wireless Sensor Networks and IoT
+wireless,"5G, 6G and wireless",T13541,IoT-based Control Systems
+wireless,"5G, 6G and wireless",T13918,Advanced Data and IoT Technologies
+wireless,"5G, 6G and wireless",T13924,Internet of Things and Social Network Interactions
+wireless,"5G, 6G and wireless",T14353,Wireless Sensor Networks for Data Analysis

@@ -1,2 +1,104 @@
-# company-research-exposure
-What the scientists of listed companies publish, by theme: 3,566 listed companies, 3.0 million papers, 20 themes. The open sample holds the 300 most active companies, by theme and year since 2010.
+# Company research exposure: what the scientists of listed companies publish
+
+A company can call itself an AI, battery or cancer company in its annual report. This dataset looks at what its own scientists publish instead. It ties research papers to the listed company their authors work for, and counts them by theme.
+
+**The whole file:** 3,566 listed companies, 3.0 million papers, 20 themes, by quarter, up to 2026-12-25. **Here, free:** the 300 listed companies that published most since 2024, by theme and year since 2010.
+
+| File | What it holds |
+|---|---|
+| [`data/companies.csv`](data/companies.csv) | One row per company: country, exchange (MIC), ticker, ISIN, LEI and CIK where known, number of research units, papers per period |
+| [`data/exposure.csv`](data/exposure.csv) | One row per company and theme: papers 2021 to 2023 and 2024 to 2026, their share of the company's papers, and the company's share of all company papers in the theme |
+| [`data/yearly.csv`](data/yearly.csv) | One row per company, theme and year since 2010: number of papers. Theme `all` counts every paper once |
+| [`data/themes.csv`](data/themes.csv) | Which research topics make up each theme |
+
+## Who publishes most, by theme
+
+Papers of all 3,566 companies, 2024 to 2026 against 2021 to 2023.
+
+| Theme | Papers since 2024 | Before | Companies | Most papers since 2024 |
+|---|---|---|---|---|
+| Ageing and brain disease | 3,468 | 3,435 | 369 | Roche (346), Eli Lilly and Company (286), Eisai (281) |
+| Artificial intelligence | 45,669 | 37,461 | 1,158 | Microsoft (3,320), Alibaba Group (3,198), Tencent (2,974) |
+| Batteries and energy storage | 4,453 | 3,271 | 459 | Contemporary Amperex Technology Co. Limited (261), Sinopec (190), Hyundai Motor Company (158) |
+| Cancer | 18,363 | 18,674 | 746 | AstraZeneca (1,358), Roche (1,279), Merck & Co. (1,178) |
+| Clean energy | 8,129 | 5,844 | 762 | Sinopec (848), Power Construction Corporation of China (477), Saudi Aramco (363) |
+| Cybersecurity | 9,360 | 7,237 | 648 | IBM (512), Alphabet Inc. (485), NTT, Inc. (474) |
+| Food and farming | 3,722 | 3,724 | 606 | Corteva (230), Luzhou Laojiao (176), BASF (167) |
+| Genomics and gene therapy | 5,674 | 5,272 | 472 | Roche (482), AstraZeneca (308), Illumina (178) |
+| Infection and vaccines | 9,051 | 11,062 | 619 | Pfizer (1,086), GSK (855), Merck & Co. (756) |
+| Medical devices and imaging | 5,627 | 5,463 | 514 | Siemens Healthineers (1,041), United Imaging Healthcare (515), Koninklijke Philips NV (441) |
+| Obesity, diabetes and metabolism | 3,101 | 2,806 | 271 | Novo Nordisk (585), Eli Lilly and Company (506), AstraZeneca (264) |
+| Electric and self-driving vehicles | 4,053 | 3,668 | 454 | CRRC (227), China Railway Group Limited (183), China Mobile (150) |
+| Nuclear energy | 875 | 646 | 154 | Korea Electric Power Corporation (164), ČEZ Group (143), Mitsubishi Heavy Industries (42) |
+| Oil and gas | 12,582 | 12,432 | 210 | PetroChina (4,466), Sinopec (3,129), Saudi Aramco (1,122) |
+| Quantum technology | 3,981 | 2,387 | 284 | IBM (643), Alphabet Inc. (256), NTT, Inc. (241) |
+| Robotics and automation | 5,498 | 3,991 | 510 | Microsoft (318), Tencent (299), Nvidia (291) |
+| Semiconductors | 11,111 | 9,993 | 526 | Samsung Electronics (1,340), STMicroelectronics (633), Intel (597) |
+| Space | 1,672 | 1,087 | 252 | Airbus (123), China Telecom (94), Thales Group (84) |
+| Water, waste and recycling | 2,851 | 2,444 | 501 | Sinopec (379), Power Construction Corporation of China (169), PetroChina (125) |
+| 5G, 6G and wireless | 10,191 | 9,878 | 525 | China Mobile (946), NTT, Inc. (677), Nokia (620) |
+
+## Where China's listed companies gained most
+
+Share of all listed companies' papers in the theme.
+
+| Theme | China, 2021 to 2023 | China, since 2024 | US, 2021 to 2023 | US, since 2024 |
+|---|---|---|---|---|
+| Robotics and automation | 16% | 33% | 42% | 33% |
+| Batteries and energy storage | 22% | 35% | 18% | 15% |
+| Electric and self-driving vehicles | 28% | 40% | 21% | 17% |
+| Oil and gas | 49% | 61% | 21% | 13% |
+| Clean energy | 25% | 36% | 15% | 12% |
+
+Huawei and other companies without a listing are not in the file, so these are shares of what listed companies publish.
+
+## Two tests
+
+**Do companies that publish more grow more?** We tied the papers to the yearly accounts of 734 companies in the EU's R&D scoreboard, 7,995 company-years from 2005 to 2023, and compared each company with others of its sector in the same year.
+
+| | Papers that year | Sales, next year | R&D spending, next year |
+|---|---|---|---|
+| Fifth whose papers grew most | +47% | +6.2% | +6.9% |
+| Fifth whose papers fell most | -27% | +4.7% | +4.7% |
+
+These are middle values. Against their sector, the two groups are 2.8 points of sales growth and 3.3 points of R&D growth apart. The link stays when a company's own last three years of growth are taken into account (t 4.0 for sales, t 3.7 for R&D). What the test did **not** find matters as much: no link with next year's market value, no proven link for US companies taken alone, and a rising share of one theme predicted nothing by itself. The link also runs the other way: companies that grow publish more later.
+
+**Do the themes find the right companies?** We took five theme funds and asked how well a company's share of papers in the theme separates the fund's holdings from other US-listed companies. 0.5 is a coin toss, 1 is perfect. Only companies with at least 20 papers since 2020 count, and the funds' holdings are those of 23 December 2026.
+
+| Our theme | Fund | Score | Holdings compared |
+|---|---|---|---|
+| Semiconductors | S&P Semiconductor (XSD) | 0.90 | 24 |
+| Five medicine themes together | S&P Biotech (XBI) | 0.82 | 79 |
+| Clean energy and batteries | S&P Kensho Grid Innovation (CNRG) | 0.90 | 11 |
+| Electric vehicles and batteries | S&P Kensho Smart Mobility (HAIL) | 0.87 | 25 |
+| Space | S&P Kensho Final Frontiers (ROKT) | 0.91 | 20 |
+
+## How it was made
+
+- The papers come from [OpenAlex](https://openalex.org), an open index of research: its bulk file of October 2026, and its API for everything since July. Retracted papers are left out.
+- An author's address on a paper names the lab or company unit they work for. 6,669 such units were tied to a listed company: through Wikidata, by exact name on the exchanges' own lists, and by reading. AI models read every unit tied to another name and corrected 380 of them.
+- **Checked:** for every unit we read up to four papers and the address their authors wrote, 24,812 papers in all. 97.7% of the addresses name the company or its unit. Weighted by papers, about 1.4% turned out not to be the company's. Units that failed were then removed.
+- A company's history includes the companies it later bought. The whole file lists 299 takeovers and name changes, 272 with the month, so papers can be counted from the day they joined.
+- Themes are lists of OpenAlex topics chosen by hand. A topic can belong to two themes, so themes do not add up to a total.
+- Tickers were compared with the lists of the US, Tokyo, Hong Kong, Taiwan, Swiss and Australian exchanges on 24 and 25 December 2026. Elsewhere `listed_now` says "not checked".
+
+## What it can't tell you
+
+- Many companies publish little or nothing. 1,399 of the 3,566 have 20 or more papers since 2024. Banks, shops and property companies mostly have none.
+- About one paper in eight carries only a year. It counts in that year, and in no quarter.
+- The index was rebuilt in October 2025, so nobody can reconstruct which day an older paper first showed up in it. New papers are on record a median of one day after they appear.
+- A paper with authors from two companies counts for both.
+
+## The whole file
+
+All 3,566 companies by quarter and theme, every paper with its company, the 6,669 research units and who owns them, and the takeovers with dates and sources. It costs $24,000 a year, with new files every month, and starts with a free trial of 30 days. Write to [hello@labweave.co](mailto:hello@labweave.co).
+
+It covers 80% of the weight of the fund that tracks MSCI's all-country index of large, mid and small companies (SPGM, holdings of 23 December 2026), counting companies with at least one paper since 2023, and 72% with at least 20.
+
+A company tied to the wrong lab, or a theme that misses something, is worth an issue here.
+
+## Cite and license
+
+Labweave. *Company research exposure: what the scientists of listed companies publish* [Data set]. https://github.com/founden-bot/company-research-exposure
+
+The sample and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Labweave](https://labweave.co) is not connected to the companies, the funds or MSCI. Nothing here is investment advice.

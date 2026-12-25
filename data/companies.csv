@@ -1,4 +1,4 @@
-company_id,company,country,exchange_mic,ticker,listed_now,isin,lei,cik,wikidata,research_units,first_year,papers_all_years,papers_2021_2023,papers_2024_2026
+company_id,company,country,exchange_mic,ticker,listed_now,isin,lei,cik,wikidata,research_units,first_year,papers_all_years,papers_2021_2023,papers_since_2024
 sinopec,Sinopec,CN,XHKG,0386,yes,CN0005789556,529900A2OB24EZ5B3J19,,Q831445,7,1987,35257,6481,9852
 microsoft,Microsoft,US,XNAS,MSFT,yes,US5949181045,INR2EJN1ERAN0W5ZP974,0000789019,Q2283,32,1970,56970,8482,8288
 alphabet,Alphabet Inc.,US,XNAS,GOOG,yes,US02079K1079,5493006MHB84DD0ZWV18,0001652044,Q20800404,11,1966,31691,7677,7801

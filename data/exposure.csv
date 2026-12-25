@@ -1,4 +1,4 @@
-company_id,company,ticker,theme,papers_2024_2026,share_of_papers_2024_2026,papers_2021_2023,share_of_papers_2021_2023,share_of_all_company_papers_in_theme_2024_2026
+company_id,company,ticker,theme,papers_since_2024,share_of_papers_since_2024,papers_2021_2023,share_of_papers_2021_2023,share_of_all_company_papers_in_theme_since_2024
 sinopec,Sinopec,0386,ageing,4,0.0004,1,0.0002,0.001155
 sinopec,Sinopec,0386,ai,136,0.0138,48,0.0074,0.002999
 sinopec,Sinopec,0386,batteries,190,0.0193,75,0.0116,0.043172

@@ -7,13 +7,13 @@ A company can call itself an AI, battery or cancer company in its annual report.
 | File | What it holds |
 |---|---|
 | [`data/companies.csv`](data/companies.csv) | One row per company: country, exchange (MIC), ticker, ISIN, LEI and CIK where known, number of research units, papers per period |
-| [`data/exposure.csv`](data/exposure.csv) | One row per company and theme: papers 2021 to 2023 and 2024 to 2026, their share of the company's papers, and the company's share of all company papers in the theme |
+| [`data/exposure.csv`](data/exposure.csv) | One row per company and theme: papers 2021 to 2023 and since 2024, their share of the company's papers, and the company's share of all company papers in the theme |
 | [`data/yearly.csv`](data/yearly.csv) | One row per company, theme and year since 2010: number of papers. Theme `all` counts every paper once |
 | [`data/themes.csv`](data/themes.csv) | Which research topics make up each theme |
 
 ## Who publishes most, by theme
 
-Papers of all 3,565 companies, 2024 to 2026 against 2021 to 2023.
+Papers of all 3,565 companies, since 2024 against 2021 to 2023.
 
 | Theme | Papers since 2024 | Before | Companies | Most papers since 2024 |
 |---|---|---|---|---|

@@ -105,6 +105,14 @@ Query the yearly figures for 1,364 listed companies (and US federal lab instrume
 
 The connector returns yearly totals only. The quarterly series, all 3,550 companies, individual papers, and share identifiers stay in the licensed file.
 
+## OpenBB Workspace
+
+Load both institutional apps directly inside OpenBB Workspace with one custom data source URL:
+
+- **Custom backend URL:** `https://labweave.co/api/openbb`
+- **Apps included:** `Listed Company Research by Theme` (20 themes, 1,364 active listed companies, yearly trends, theme splits, and research units) and `Lab Instrument Purchases by Maker`
+- **Authentication:** No key required for summary tables; pass a trial or licence key in `X-API-KEY` to unlock licensed download links and quarterly purchase tables
+
 ## The whole file
 
 All 3,550 companies by quarter and theme, every paper with its company, the 6,655 research units and who owns them, and the takeovers with dates and sources. It costs $24,000 a year, with new files every month, and starts with a free trial of 30 days at [labweave.co/companies](https://labweave.co/companies#whole-file) or by writing to [hello@labweave.co](mailto:hello@labweave.co). Answers to the FISD Data Provider Due Diligence Questionnaire (sources, licences, robots.txt, personal data, inside information, and AI checks) are at [labweave.co/due-diligence](https://labweave.co/due-diligence).

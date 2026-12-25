@@ -99,6 +99,6 @@ A company tied to the wrong lab, or a theme that misses something, is worth an i
 
 ## Cite and license
 
-Labweave. *Company research exposure: what the scientists of listed companies publish* [Data set]. https://github.com/founden-bot/company-research-exposure
+Labweave. *Company research exposure: what the scientists of listed companies publish* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25618438](https://doi.org/10.5281/zenodo.25618438)
 
 The sample and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Labweave](https://labweave.co) is not connected to the companies, the funds or MSCI. Nothing here is investment advice.

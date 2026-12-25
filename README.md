@@ -6,7 +6,7 @@ A company can call itself an AI, battery or cancer company in its annual report.
 
 | File | What it holds |
 |---|---|
-| [`data/companies.csv`](data/companies.csv) | One row per company: country, exchange (MIC), ticker, ISIN, LEI and CIK where known, number of research units, papers per period |
+| [`data/companies.csv`](data/companies.csv) | One row per company: country of its head office, exchange (MIC), ticker, ISIN, LEI and CIK where known, number of research units, papers per period |
 | [`data/exposure.csv`](data/exposure.csv) | One row per company and theme: papers 2021 to 2023 and since 2024, their share of the company's papers, and the company's share of all company papers in the theme |
 | [`data/yearly.csv`](data/yearly.csv) | One row per company, theme and year since 2010: number of papers. Theme `all` counts every paper once |
 | [`data/themes.csv`](data/themes.csv) | Which research topics make up each theme |
@@ -18,25 +18,25 @@ Papers of all 3,565 companies, since 2024 against 2021 to 2023.
 | Theme | Papers since 2024 | Before | Companies | Most papers since 2024 |
 |---|---|---|---|---|
 | Ageing and brain disease | 3,462 | 3,427 | 366 | Roche (346), Eli Lilly and Company (286), Eisai (281) |
-| Artificial intelligence | 45,346 | 37,315 | 1,155 | Microsoft (3,320), Alibaba Group (3,198), Tencent (2,974) |
-| Batteries and energy storage | 4,401 | 3,248 | 454 | Contemporary Amperex Technology Co. Limited (261), Sinopec (190), Hyundai Motor Company (158) |
-| Cancer | 18,338 | 18,661 | 745 | AstraZeneca (1,358), Roche (1,277), Merck & Co. (1,178) |
-| Clean energy | 8,037 | 5,789 | 755 | Sinopec (848), Power Construction Corporation of China (477), Saudi Aramco (363) |
-| Cybersecurity | 9,248 | 7,190 | 641 | IBM (512), Alphabet Inc. (485), NTT, Inc. (474) |
-| Food and farming | 3,687 | 3,681 | 602 | Corteva (230), Luzhou Laojiao (176), BASF (167) |
+| Artificial intelligence | 53,174 | 42,213 | 1,208 | Microsoft (4,107), Alibaba Group (3,679), Tencent (3,500) |
+| Batteries and energy storage | 3,829 | 2,712 | 417 | Contemporary Amperex Technology Co. Limited (259), Sinopec (190), General Motors (147) |
+| Cancer | 17,851 | 18,224 | 715 | AstraZeneca (1,343), Roche (1,255), Merck & Co. (1,166) |
+| Clean energy | 8,453 | 5,967 | 742 | Sinopec (832), Power Construction Corporation of China (607), Saudi Aramco (367) |
+| Cybersecurity | 7,295 | 5,677 | 590 | Alphabet Inc. (412), IBM (404), Microsoft (344) |
+| Food and farming | 3,658 | 3,667 | 597 | Corteva (230), Luzhou Laojiao (176), BASF (167) |
 | Genomics and gene therapy | 5,663 | 5,267 | 470 | Roche (482), AstraZeneca (308), Illumina (178) |
-| Infection and vaccines | 9,042 | 11,047 | 614 | Pfizer (1,086), GSK (855), Merck & Co. (756) |
-| Medical devices and imaging | 5,598 | 5,471 | 508 | Siemens Healthineers (1,042), United Imaging Healthcare (515), Koninklijke Philips NV (441) |
+| Infection and vaccines | 8,740 | 10,727 | 604 | Pfizer (1,062), GSK (832), Merck & Co. (717) |
+| Medical devices and imaging | 5,545 | 5,398 | 500 | Siemens Healthineers (1,042), United Imaging Healthcare (515), Koninklijke Philips NV (440) |
 | Obesity, diabetes and metabolism | 3,098 | 2,807 | 269 | Novo Nordisk (585), Eli Lilly and Company (506), AstraZeneca (264) |
-| Electric and self-driving vehicles | 3,915 | 3,601 | 447 | CRRC (227), China Mobile (150), Toyota (134) |
-| Nuclear energy | 873 | 644 | 152 | Korea Electric Power Corporation (164), ČEZ Group (143), Mitsubishi Heavy Industries (42) |
+| Electric and self-driving vehicles | 3,627 | 3,320 | 401 | Toyota (164), Geely Automobile (115), BYD (112) |
+| Nuclear energy | 850 | 630 | 142 | Korea Electric Power Corporation (164), ČEZ Group (143), Mitsubishi Heavy Industries (42) |
 | Oil and gas | 12,551 | 12,416 | 207 | PetroChina (4,466), Sinopec (3,129), Saudi Aramco (1,122) |
 | Quantum technology | 3,967 | 2,374 | 280 | IBM (643), Alphabet Inc. (256), NTT, Inc. (241) |
-| Robotics and automation | 5,388 | 3,948 | 505 | Microsoft (318), Tencent (299), Nvidia (291) |
+| Robotics and automation | 3,472 | 2,628 | 453 | Nvidia (171), Microsoft (147), Toyota (143) |
 | Semiconductors | 11,071 | 9,945 | 522 | Samsung Electronics (1,340), STMicroelectronics (633), Intel (597) |
-| Space | 1,642 | 1,062 | 248 | Airbus (123), China Telecom (94), Thales Group (84) |
+| Space | 1,543 | 978 | 221 | Airbus (109), China Telecom (94), Thales Group (84) |
 | Water, waste and recycling | 2,834 | 2,437 | 496 | Sinopec (379), Power Construction Corporation of China (169), PetroChina (125) |
-| 5G, 6G and wireless | 9,985 | 9,723 | 521 | China Mobile (946), NTT, Inc. (677), Nokia (620) |
+| 5G, 6G and wireless | 10,222 | 9,855 | 518 | China Mobile (1,014), NTT, Inc. (680), China Telecom (640) |
 
 ## Where China's listed companies gained most
 
@@ -44,11 +44,11 @@ Share of all listed companies' papers in the theme.
 
 | Theme | China, 2021 to 2023 | China, since 2024 | US, 2021 to 2023 | US, since 2024 |
 |---|---|---|---|---|
-| Robotics and automation | 16% | 32% | 42% | 34% |
-| Batteries and energy storage | 22% | 34% | 18% | 15% |
 | Oil and gas | 49% | 61% | 21% | 13% |
-| Clean energy | 25% | 36% | 15% | 12% |
-| Electric and self-driving vehicles | 27% | 38% | 22% | 18% |
+| Batteries and energy storage | 22% | 33% | 15% | 13% |
+| Clean energy | 26% | 37% | 15% | 12% |
+| Electric and self-driving vehicles | 21% | 32% | 21% | 17% |
+| Robotics and automation | 17% | 27% | 27% | 26% |
 
 China includes Hong Kong. Huawei and other companies without a listing are not in the file, so these are shares of what listed companies publish.
 
@@ -69,8 +69,8 @@ These are middle values. Against their sector, the two groups are 2.8 points of 
 |---|---|---|---|
 | Semiconductors | S&P Semiconductor (XSD) | 0.90 | 24 |
 | Five medicine themes together | S&P Biotech (XBI) | 0.82 | 79 |
-| Clean energy and batteries | S&P Kensho Grid Innovation (CNRG) | 0.90 | 11 |
-| Electric vehicles and batteries | S&P Kensho Smart Mobility (HAIL) | 0.87 | 25 |
+| Clean energy and batteries | S&P Kensho Grid Innovation (CNRG) | 0.89 | 10 |
+| Electric vehicles and batteries | S&P Kensho Smart Mobility (HAIL) | 0.85 | 25 |
 | Space | S&P Kensho Final Frontiers (ROKT) | 0.91 | 20 |
 
 ## How it was made
@@ -80,7 +80,9 @@ These are middle values. Against their sector, the two groups are 2.8 points of 
 - 70 units carry a name that several companies share, such as Siemens and Siemens Healthineers. Their papers were divided one by one, by the address the authors wrote.
 - **Checked:** for every unit we read up to four papers and the address their authors wrote, 24,812 papers in all. 97.7% of the addresses name the company or its unit. Weighted by papers, about 1.4% turned out not to be the company's. Units that failed were then removed.
 - A company's history includes the companies it later bought. The whole file lists 299 takeovers and name changes, 272 with the month, so papers can be counted from the day they joined.
-- Themes are lists of OpenAlex topics chosen by hand. A topic can belong to two themes, so themes do not add up to a total.
+- Themes are lists of OpenAlex topics chosen by hand, then checked on 25 December 2026: AI models read recent titles of every topic with at least 0.6% of its theme's papers. 24 topics were taken out because their papers are about something else today (`Reinforcement Learning in Robotics`, for one, is now mostly about training language models), and 15 were added.
+- A topic can belong to two themes, so themes do not add up to a total.
+- A company's country is that of its head office, mostly by Wikidata.
 - Tickers were compared with the lists of the US, Tokyo, Hong Kong, Taiwan, Swiss and Australian exchanges on 24 and 25 December 2026. Elsewhere `listed_now` says "not checked".
 
 ## What it can't tell you

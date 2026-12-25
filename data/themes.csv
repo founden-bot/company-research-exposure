@@ -19,24 +19,30 @@ ai,Artificial intelligence,T10057,Face and Expression Recognition
 ai,Artificial intelligence,T10181,Natural Language Processing Techniques
 ai,Artificial intelligence,T10201,Speech Recognition and Synthesis
 ai,Artificial intelligence,T10203,Recommender Systems and Techniques
+ai,Artificial intelligence,T10260,Software Engineering Research
+ai,Artificial intelligence,T10286,Information Retrieval and Search Behavior
 ai,Artificial intelligence,T10320,Neural Networks and Applications
 ai,Artificial intelligence,T10331,Video Surveillance and Tracking Methods
 ai,Artificial intelligence,T10444,Context-Aware Activity Recognition Systems
 ai,Artificial intelligence,T10456,Multi-Agent Systems and Negotiation
 ai,Artificial intelligence,T10462,Reinforcement Learning in Robotics
 ai,Artificial intelligence,T10502,Advanced Memory and Neural Computing
+ai,Artificial intelligence,T10531,Advanced Vision and Imaging
 ai,Artificial intelligence,T10538,Data Mining Algorithms and Applications
 ai,Artificial intelligence,T10601,Handwritten Text Recognition Techniques
 ai,Artificial intelligence,T10616,Smart Agriculture and AI
 ai,Artificial intelligence,T10627,Advanced Image and Video Retrieval Techniques
 ai,Artificial intelligence,T10637,Advanced Clustering Algorithms Research
 ai,Artificial intelligence,T10664,Sentiment Analysis and Opinion Mining
+ai,Artificial intelligence,T10719,3D Shape Modeling and Analysis
 ai,Artificial intelligence,T10775,Generative Adversarial Networks and Image Synthesis
 ai,Artificial intelligence,T10812,Human Pose and Action Recognition
 ai,Artificial intelligence,T10824,Image Retrieval and Classification Techniques
 ai,Artificial intelligence,T10860,Speech and Audio Processing
 ai,Artificial intelligence,T10862,AI in cancer detection
+ai,Artificial intelligence,T10883,Ethics and Social Impacts of AI
 ai,Artificial intelligence,T10906,AI-based Problem Solving and Planning
+ai,Artificial intelligence,T11105,Advanced Image Processing Techniques
 ai,Artificial intelligence,T11206,Model Reduction and Neural Networks
 ai,Artificial intelligence,T11273,Advanced Graph Neural Networks
 ai,Artificial intelligence,T11307,Domain Adaptation and Few-Shot Learning
@@ -61,7 +67,9 @@ ai,Artificial intelligence,T12026,Explainable Artificial Intelligence (XAI)
 ai,Artificial intelligence,T12031,Speech and dialogue systems
 ai,Artificial intelligence,T12072,Machine Learning and Algorithms
 ai,Artificial intelligence,T12101,Advanced Bandit Algorithms Research
+ai,Artificial intelligence,T12205,Time Series Analysis and Forecasting
 ai,Artificial intelligence,T12254,Machine Learning in Bioinformatics
+ai,Artificial intelligence,T12290,Human Motion and Animation
 ai,Artificial intelligence,T12391,Artificial Immune Systems Applications
 ai,Artificial intelligence,T12422,Radiomics and Machine Learning in Medical Imaging
 ai,Artificial intelligence,T12535,Machine Learning and Data Classification
@@ -85,7 +93,6 @@ batteries,Batteries and energy storage,T10179,Supercapacitor Materials and Fabri
 batteries,Batteries and energy storage,T10281,Advanced Battery Materials and Technologies
 batteries,Batteries and energy storage,T10663,Advanced Battery Technologies Research
 batteries,Batteries and energy storage,T10768,Electric Vehicles and Infrastructure
-batteries,Batteries and energy storage,T10808,Electric and Hybrid Vehicle Technologies
 batteries,Batteries and energy storage,T11690,Advanced battery technologies research
 cancer,Cancer,T10073,Hepatocellular Carcinoma Treatment and Prognosis
 cancer,Cancer,T10124,Prostate Cancer Diagnosis and Treatment
@@ -107,7 +114,6 @@ cancer,Cancer,T10358,Advanced Radiotherapy Techniques
 cancer,Cancer,T10392,Cutaneous Melanoma Detection and Management
 cancer,Cancer,T10417,Lung Cancer Treatments and Mutations
 cancer,Cancer,T10422,Angiogenesis and VEGF in Cancer
-cancer,Cancer,T10433,Carcinogens and Genotoxicity Assessment
 cancer,Cancer,T10449,Renal cell carcinoma treatment
 cancer,Cancer,T10458,Bladder and Urothelial Cancer Treatments
 cancer,Cancer,T10515,Cancer-related molecular mechanisms research
@@ -185,17 +191,15 @@ cancer,Cancer,T13437,Mechanisms of cancer metastasis
 cancer,Cancer,T13544,Women's cancer prevention and management
 cancer,Cancer,T13779,Cancer Mechanisms and Therapy
 cancer,Cancer,T14135,Cancer and biochemical research
-clean-energy,Clean energy,T10024,TiO2 Photocatalysis and Solar Cells
 clean-energy,Clean energy,T10030,Electrocatalysts for Energy Conversion
-clean-energy,Clean energy,T10045,Organic Electronics and Photovoltaics
 clean-energy,Clean energy,T10088,Thermochemical Biomass Conversion Processes
 clean-energy,Clean energy,T10171,Biofuel production and bioconversion
 clean-energy,Clean energy,T10223,Microgrid Control and Optimization
 clean-energy,Clean energy,T10284,Anaerobic Digestion and Biogas Production
 clean-energy,Clean energy,T10311,Advancements in Solid Oxide Fuel Cells
 clean-energy,Clean energy,T10409,Fuel Cells and Related Materials
+clean-energy,Clean energy,T10424,Electric Power System Optimization
 clean-energy,Clean energy,T10468,Photovoltaic System Optimization Techniques
-clean-energy,Clean energy,T10476,Algal biology and biofuel production
 clean-energy,Clean energy,T10507,Biodiesel Production and Applications
 clean-energy,Clean energy,T10603,Smart Grid Energy Management
 clean-energy,Clean energy,T10624,Silicon and Solar Cell Technologies
@@ -207,6 +211,7 @@ clean-energy,Clean energy,T10917,Smart Grid Security and Resilience
 clean-energy,Clean energy,T10967,Carbon Dioxide Capture Technologies
 clean-energy,Clean energy,T11007,Hybrid Renewable Energy Systems
 clean-energy,Clean energy,T11009,Catalysis for Biomass Conversion
+clean-energy,Clean energy,T11185,Integrated Energy Systems Optimization
 clean-energy,Clean energy,T11225,Geothermal Energy Systems and Applications
 clean-energy,Clean energy,T11231,Microbial Fuel Cells and Bioremediation
 clean-energy,Clean energy,T11250,Wave and Wind Energy Systems
@@ -222,9 +227,7 @@ clean-energy,Clean energy,T12838,Photovoltaic Systems and Sustainability
 clean-energy,Clean energy,T13298,Solar Energy Systems and Technologies
 clean-energy,Clean energy,T14444,Power Systems and Renewable Energy
 clean-energy,Clean energy,T14481,Renewable Energy and Sustainability
-cybersecurity,Cybersecurity,T10020,Quantum Information and Cryptography
 cybersecurity,Cybersecurity,T10237,Cryptography and Data Security
-cybersecurity,Cybersecurity,T10270,Blockchain Technology Applications and Security
 cybersecurity,Cybersecurity,T10388,Advanced Steganography and Watermarking Techniques
 cybersecurity,Cybersecurity,T10400,Network Security and Intrusion Detection
 cybersecurity,Cybersecurity,T10734,Information and Cyber Security
@@ -234,7 +237,6 @@ cybersecurity,Cybersecurity,T10917,Smart Grid Security and Resilience
 cybersecurity,Cybersecurity,T10951,Cryptographic Implementations and Security
 cybersecurity,Cybersecurity,T10964,Wireless Communication Security Techniques
 cybersecurity,Cybersecurity,T11017,Chaos-based Image/Signal Encryption
-cybersecurity,Cybersecurity,T11130,Coding theory and cryptography
 cybersecurity,Cybersecurity,T11241,Advanced Malware Detection Techniques
 cybersecurity,Cybersecurity,T11424,Security and Verification in Computing
 cybersecurity,Cybersecurity,T11498,Security in Wireless Sensor Networks
@@ -310,7 +312,6 @@ food-farming,Food and farming,T12407,Plant Growth Enhancement Techniques
 food-farming,Food and farming,T12431,Sugarcane Cultivation and Processing
 food-farming,Food and farming,T12436,Agronomic Practices and Intercropping Systems
 food-farming,Food and farming,T12475,Plant Parasitism and Resistance
-food-farming,Food and farming,T12486,Food Supply Chain Traceability
 food-farming,Food and farming,T12489,Microbial Metabolites in Food Biotechnology
 food-farming,Food and farming,T12566,Nitrogen and Sulfur Effects on Brassica
 food-farming,Food and farming,T12571,Soybean genetics and cultivation
@@ -430,7 +431,6 @@ infection,Infection and vaccines,T11515,Bacillus and Francisella bacterial resea
 infection,Infection and vaccines,T11551,Infective Endocarditis Diagnosis and Management
 infection,Infection and vaccines,T11581,Viral Infections and Outbreaks Research
 infection,Infection and vaccines,T11655,HIV-related health complications and treatments
-infection,Infection and vaccines,T11663,Viral Infectious Diseases and Gene Expression in Insects
 infection,Infection and vaccines,T11681,Nosocomial Infections in ICU
 infection,Infection and vaccines,T11684,Vibrio bacteria research studies
 infection,Infection and vaccines,T11688,Microbial infections and disease research
@@ -494,7 +494,6 @@ medtech,Medical devices and imaging,T11361,Digital Radiography and Breast Imagin
 medtech,Medical devices and imaging,T11363,Dental Radiography and Imaging
 medtech,Medical devices and imaging,T11438,Retinal Imaging and Analysis
 medtech,Medical devices and imaging,T11446,Mobile Health and mHealth Applications
-medtech,Medical devices and imaging,T11569,Optical Coherence Tomography Applications
 medtech,Medical devices and imaging,T11738,Ultrasound in Clinical Applications
 medtech,Medical devices and imaging,T11932,Wireless Body Area Networks
 medtech,Medical devices and imaging,T12015,Photoacoustic and Ultrasonic Imaging
@@ -524,20 +523,14 @@ metabolic,"Obesity, diabetes and metabolism",T11339,"Metabolism, Diabetes, and C
 metabolic,"Obesity, diabetes and metabolism",T11623,Hyperglycemia and glycemic control in critically ill and hospitalized patients
 metabolic,"Obesity, diabetes and metabolism",T12066,Obesity and Health Practices
 metabolic,"Obesity, diabetes and metabolism",T12539,Pharmacology and Obesity Treatment
-mobility,Electric and self-driving vehicles,T10370,Traffic and Road Safety
 mobility,Electric and self-driving vehicles,T10524,Traffic control and management
 mobility,Electric and self-driving vehicles,T10761,Vehicular Ad Hoc Networks (VANETs)
-mobility,Electric and self-driving vehicles,T10842,Railway Engineering and Dynamics
+mobility,Electric and self-driving vehicles,T10768,Electric Vehicles and Infrastructure
+mobility,Electric and self-driving vehicles,T10805,Vehicle Dynamics and Control Systems
+mobility,Electric and self-driving vehicles,T10808,Electric and Hybrid Vehicle Technologies
 mobility,Electric and self-driving vehicles,T11099,Autonomous Vehicle Technology and Safety
-mobility,Electric and self-driving vehicles,T11133,UAV Applications and Optimization
-mobility,Electric and self-driving vehicles,T11344,Traffic Prediction and Management Techniques
-mobility,Electric and self-driving vehicles,T11489,Air Traffic Management and Optimization
-mobility,Electric and self-driving vehicles,T11568,Railway Systems and Energy Efficiency
 mobility,Electric and self-driving vehicles,T11942,Transportation and Mobility Innovations
 mobility,Electric and self-driving vehicles,T12406,IoT and GPS-based Vehicle Safety Systems
-mobility,Electric and self-driving vehicles,T13295,Safety Systems Engineering in Autonomy
-mobility,Electric and self-driving vehicles,T13615,Transportation Systems and Safety
-mobility,Electric and self-driving vehicles,T14204,Railway Systems and Materials Science
 nuclear,Nuclear energy,T10346,Magnetic confinement fusion research
 nuclear,Nuclear energy,T10592,Fusion materials and technologies
 nuclear,Nuclear energy,T10597,Nuclear reactor physics and engineering
@@ -545,7 +538,6 @@ nuclear,Nuclear energy,T11242,Nuclear Materials and Properties
 nuclear,Nuclear energy,T12506,Nuclear materials and radiation effects
 nuclear,Nuclear energy,T12560,Nuclear Engineering Thermal-Hydraulics
 nuclear,Nuclear energy,T13209,Cold Fusion and Nuclear Reactions
-nuclear,Nuclear energy,T13465,"Graphite, nuclear technology, radiation studies"
 nuclear,Nuclear energy,T13769,Fusion and Plasma Physics Studies
 nuclear,Nuclear energy,T13923,Nuclear and radioactivity studies
 oil-gas,Oil and gas,T10399,Hydrocarbon exploration and reservoir analysis
@@ -560,10 +552,10 @@ oil-gas,Oil and gas,T14224,"Oil, Gas, and Environmental Issues"
 quantum,Quantum technology,T10020,Quantum Information and Cryptography
 quantum,Quantum technology,T10682,Quantum Computing Algorithms and Architecture
 robotics,Robotics and automation,T10191,Robotics and Sensor-Based Localization
-robotics,Robotics and automation,T10462,Reinforcement Learning in Robotics
 robotics,Robotics and automation,T10571,Robotic Mechanisms and Dynamics
 robotics,Robotics and automation,T10586,Robotic Path Planning Algorithms
 robotics,Robotics and automation,T10653,Robot Manipulation and Learning
+robotics,Robotics and automation,T10709,Social Robot Interaction and HRI
 robotics,Robotics and automation,T10868,Soft Robotics and Applications
 robotics,Robotics and automation,T10879,Robotic Locomotion and Control
 robotics,Robotics and automation,T11023,Prosthetics and Rehabilitation Robotics
@@ -606,7 +598,6 @@ space,Space,T12042,Satellite Communication Systems
 space,Space,T12449,Spacecraft Design and Technology
 space,Space,T12513,Rocket and propulsion systems research
 space,Space,T12717,Space exploration and regulation
-space,Space,T13200,Spacecraft and Cryogenic Technologies
 space,Space,T13436,Space Technology and Applications
 space,Space,T14214,Space Exploration and Technology
 water-waste,"Water, waste and recycling",T10016,Adsorption and biosorption for pollutant removal
@@ -658,6 +649,7 @@ wireless,"5G, 6G and wireless",T10847,Advanced Optical Network Technologies
 wireless,"5G, 6G and wireless",T10851,Optical Wireless Communication Technologies
 wireless,"5G, 6G and wireless",T10936,Millimeter-Wave Propagation and Modeling
 wireless,"5G, 6G and wireless",T10964,Wireless Communication Security Techniques
+wireless,"5G, 6G and wireless",T11133,UAV Applications and Optimization
 wireless,"5G, 6G and wireless",T11158,Wireless Networks and Protocols
 wireless,"5G, 6G and wireless",T11383,Advanced Antenna and Metasurface Technologies
 wireless,"5G, 6G and wireless",T11392,Energy Harvesting in Wireless Networks
@@ -672,7 +664,6 @@ wireless,"5G, 6G and wireless",T12079,IoT Networks and Protocols
 wireless,"5G, 6G and wireless",T12222,IoT-based Smart Home Systems
 wireless,"5G, 6G and wireless",T12791,Full-Duplex Wireless Communications
 wireless,"5G, 6G and wireless",T12801,Bluetooth and Wireless Communication Technologies
-wireless,"5G, 6G and wireless",T13038,Internet of Things and AI
 wireless,"5G, 6G and wireless",T13121,Radio Wave Propagation Studies
 wireless,"5G, 6G and wireless",T13420,Arduino and IoT Applications
 wireless,"5G, 6G and wireless",T13535,Wireless Sensor Networks and IoT

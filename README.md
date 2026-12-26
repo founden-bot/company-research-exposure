@@ -121,3 +121,12 @@ The sample and this README are licensed under [CC BY 4.0](https://creativecommon
 - **US Research Core Facility 33-Experiment Cost Models (93 Configurations):** [Zenodo DOI 10.5281/zenodo.25644067](https://doi.org/10.5281/zenodo.25644067) | [Figshare DOI 10.6084/m9.figshare.35494606](https://doi.org/10.6084/m9.figshare.35494606) | [Interactive calculators](https://labweave.co/labs/cost-calculator)
 - **French MESR CIR-Approved R&D Laboratories (2,932 Labs):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [CIR directory](https://labweave.co/fr/agrement-cir)
 - **Free MCP Server & OpenBB Workspace Integration:** [labweave-mcp](https://github.com/founden-bot/labweave-mcp) | Endpoints `https://labweave.co/api/mcp/companies` and `https://labweave.co/api/openbb`
+
+## AI Experiment Validation Planner, Python/R CLI & Colab Notebook
+
+Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and prefilled quote links:
+
+- Interactive web planner (free, no account): https://labweave.co/labs/plan
+- Python CLI (`pip install git+https://github.com/founden-bot/labweave-mcp.git`), R client, Google Colab notebook & keyless MCP server (v0.1.0, MIT): https://github.com/founden-bot/labweave-mcp
+- Zenodo Software DOI: https://doi.org/10.5281/zenodo.25647998 | ELIXIR bio.tools: https://bio.tools/labweave_validation_planner
+- Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans

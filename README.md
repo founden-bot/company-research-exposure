@@ -133,3 +133,6 @@ The sample and this README are licensed under [CC BY 4.0](https://creativecommon
 - [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
 - [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
 - [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
+- [OpenBB Workspace, MCP & Federal Instrument Data Engineering Guide (Hashnode)](https://labweave.hashnode.dev/benchmarking-public-biotech-and-life-science-r-d-pipelines-with-openbb-workspace-mcp-and-federal-instrument-data)
+- [Querying Live Core Facility Prices & Company R&D via MCP (DEV.to)](https://dev.to/labweave/querying-live-research-core-facility-prices-and-listed-company-rd-pipelines-via-mcp-no-api-key-535c)
+- [32 Interactive Experiment Cost Calculators](https://labweave.co/labs/cost-calculator)

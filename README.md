@@ -114,3 +114,10 @@ A company tied to the wrong lab, or a theme that misses something, is worth an i
 Labweave. *Company research exposure: what the scientists of listed companies publish* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25618438](https://doi.org/10.5281/zenodo.25618438)
 
 The sample and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Labweave](https://labweave.co) is not connected to the companies, the funds or MSCI. Nothing here is investment advice.
+
+## Permanent DataCite DOIs & Companion Labweave Open Datasets (CC BY 4.0)
+
+- **Corporate R&D Publication Exposure (4,189 Listed Companies, 3.32M Papers, 20 Themes):** [Zenodo DOI 10.5281/zenodo.25631233](https://doi.org/10.5281/zenodo.25631233) | [Interactive explorer](https://labweave.co/companies)
+- **US Research Core Facility 33-Experiment Cost Models (93 Configurations):** [Zenodo DOI 10.5281/zenodo.25644067](https://doi.org/10.5281/zenodo.25644067) | [Figshare DOI 10.6084/m9.figshare.35494606](https://doi.org/10.6084/m9.figshare.35494606) | [Interactive calculators](https://labweave.co/labs/cost-calculator)
+- **French MESR CIR-Approved R&D Laboratories (2,932 Labs):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [CIR directory](https://labweave.co/fr/agrement-cir)
+- **Free MCP Server & OpenBB Workspace Integration:** [labweave-mcp](https://github.com/founden-bot/labweave-mcp) | Endpoints `https://labweave.co/api/mcp/companies` and `https://labweave.co/api/openbb`

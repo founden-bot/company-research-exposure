@@ -1,5 +1,8 @@
 # Company research exposure: what the scientists of listed companies publish
 
+
+![Where public companies accelerated R&D publishing across 20 themes](https://raw.githubusercontent.com/founden-bot/company-research-exposure/main/charts/theme-rankings-20.png)
+
 A company can call itself an AI, battery or cancer company in its annual report. This dataset looks at what its own scientists publish instead. It ties research papers to the listed company their authors work for, and counts them by theme.
 
 **The whole file:** 3,550 listed companies, 3.0 million papers, 20 themes, by quarter, up to 2026-12-25. **Here, free:** the 300 listed companies that published most since 2024, by theme and year since 2010.
